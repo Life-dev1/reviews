@@ -5,6 +5,8 @@ date: 2026-12-18
 categories: ["Start here"]
 description: "Why I review companies, ideas and research in public — and the five tests every review has to pass."
 draft: false
+aliases:
+  - ../about.html
 ---
 
 *Start here · [Instagram post](https://www.instagram.com/p/DhF_Ibyjkq_/)*
