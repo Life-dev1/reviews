@@ -1,51 +1,74 @@
 ---
-title: "CLD-9: Personalised Medicine Has a Factory Problem"
-subtitle: "Software can recommend a formula for one person; making one unit of it is the hard part."
+title: "CLD-9: personalised medicine has a factory problem"
 author: "Yusan Wong"
 date: 2026-12-19
-categories: [Company]
-description: "A Company Review of CLD-9: making one supplement formula for one person, the evidence checked, and why personalised is not the same as proven."
-instagram: "https://www.instagram.com/p/DhGHtD3jr3y/"
+categories: ["♦ Company Review"]
+description: "Software can recommend a formula for one person. Making one unit of it is the hard part. CLD-9 built a car-sized machine to try."
 draft: false
 ---
 
-::: {.callout-note appearance="simple"}
-♦ Company Review · Long version of [the @reviewer.inc carousel on Instagram](https://www.instagram.com/p/DhGHtD3jr3y/). CLD-9 on Instagram: [@cld9.ai](https://www.instagram.com/cld9.ai/).
-:::
+*♦ Company Review · [Instagram carousel](https://www.instagram.com/p/DhGHtD3jr3y/)*
 
-**Thesis:** Personalised medicine has a factory problem. Software can recommend a formula for one person; making one unit of it is the hard part.
+Personalised medicine is usually framed as a data problem. CLD-9 is betting
+it's also a factory problem.
+
+Software can recommend a supplement formula built around one person's
+goals. A normal production line cannot economically make one unit of it.
+CLD-9's answer is a car-sized robotic system, built over several years of
+versions, that compounds each person's stack individually.
 
 ## Claims checked
 
-| Claim | Source | Verdict | How it's treated here |
-|---|---|---|---|
-| Car-sized robotic machine, thousands of custom parts, years in stealth | [CU Boulder Leeds School of Business](https://www.colorado.edu/business/deming/news/2024/12/10/how-khushang-hirpara-and-cld-9-revolutionizing-supplement-industry) [1]; founder video | Founder/company-reported, publicly covered | Described as their build, not validated performance |
-| "Compound new drugs at 1000x speed" | Founder statement (no independent source) | Aspiration | Not used; a pharma leap is treated as option value only |
-| Clinical efficacy of personalised supplements | No clinical evidence found | Not established | Explicitly not implied: personalised ≠ proven |
-| 78% of US adults take supplements | [Pew Research Center, survey 6–12 Jul 2026, n=3,554](https://www.pewresearch.org/short-reads/2026/09/10/about-8-in-10-americans-take-supplements-and-many-see-them-as-important-to-their-health/) [2] | Survey finding | Stated with source |
-| Personalised nutrition $15.8B (2025) → $30.9B (2030), 14.4% CAGR | [MarketsandMarkets report](https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html) [3] | Forecast | Labelled as a forecast |
-| Traction, revenue, users | [Startuply CLD-9 profile](https://startuply.vc/startup/cld-9-jk5xgp) [4] | Founder-reported only | No numbers used |
+| Claim | Source | Verdict |
+|---|---|---|
+| CLD-9 is a real startup building AI-personalised supplement stacks with robotics manufacturing | [CU Boulder Leeds School of Business](https://www.colorado.edu/business/deming/news/2024/12/10/how-khushang-hirpara-and-cld-9-revolutionizing-supplement-industry) | Publicly covered; performance figures founder-reported |
+| Traction, formulation counts, technical performance | [Startuply profile](https://startuply.vc/startup/cld-9-jk5xgp) | Founder/company-reported, not independently validated |
+| 78% of US adults take supplements | [Pew Research Center, survey 6–12 Jul 2026](https://www.pewresearch.org/short-reads/2026/09/10/about-8-in-10-americans-take-supplements-and-many-see-them-as-important-to-their-health/) | Survey finding (n=3,554) |
+| Personalised nutrition $15.8B (2025) → $30.9B (2030) | [MarketsandMarkets](https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html) | Forecast (14.4% CAGR), not a fact |
+| Clinical efficacy of personalised supplements | No clinical evidence found | Not established — personalised ≠ proven |
 
-## Five tests
+The founder's longer-term ambition — compounding actual drugs far faster in
+a clean room — is exactly that: an ambition. Supplements and
+pharmaceuticals sit in very different regulatory and safety regimes, and
+that jump is the hard part.
 
-- **Problem/customer:** health optimisers who want a personal stack; brands that can't make unique SKUs.
-- **Wedge:** a flexible factory for segments of one.
-- **Model:** direct-to-consumer subscription today; manufacturing-as-a-service tomorrow.
-- **Moat:** robotics know-how, formulation data, retention and unit economics, not a "personalised" label.
-- **Execution:** trust, acquisition cost and quality control per unique formula, regulation.
-- **Validation:** repeat purchase, gross margin per formula, felt or measured benefit.
+## The five tests
+
+- **Problem and customer.** Health optimisers who want a formula built
+  around their goals, and brands that cannot economically manufacture
+  unique SKUs.
+- **Wedge.** When every customer is a segment of one, build the factory
+  that serves segments of one.
+- **Business model.** Direct-to-consumer subscription today;
+  manufacturing-as-a-service for other personalised health brands is the
+  more defensible long-term version.
+- **Moat.** A personalised label is not a moat. A flexible factory that
+  gets cheaper and better with every formula might be — robotics know-how,
+  formulation data, retention, unit economics.
+- **Execution.** Trust (will people pay monthly for benefits they cannot
+  feel?), acquisition cost and quality control per unique formula, and
+  regulation.
+- **Validation test.** Repeat purchase after the novelty wears off, gross
+  margin per unique formula, and a benefit users can feel or measure.
+
+## What I am not claiming
+
+That personalised supplements work clinically, that the pharma leap is
+near, or any traction number — none is independently verified.
 
 ## Open questions
 
-- Repeat-purchase rate.
-- Quality-control failure rate.
-- Whether manufacturing-as-a-service is real demand.
+Repeat-purchase rate, quality-control failure rate, and whether other
+brands actually want manufacturing-as-a-service. A possible Part 2: the
+smallest personalised-stack MVP — a quiz plus manual compounding — to test
+whether people pay for "made for one."
 
-**Part two candidate:** the smallest possible personalised-stack MVP (a quiz plus manual compounding) to test willingness to pay for "made for one".
+Don't just ask: is it personalised? Ask: can it be manufactured, trusted
+and renewed — one person at a time?
 
-## Sources
+## Bibliography
 
-1. CU Boulder Leeds School of Business, "How Khushang Hirpara and CLD-9 are revolutionizing the supplement industry" (10 Dec 2024) — <https://www.colorado.edu/business/deming/news/2024/12/10/how-khushang-hirpara-and-cld-9-revolutionizing-supplement-industry>
-2. Pew Research Center, "About 8 in 10 Americans take supplements" (survey Jul 2026) — <https://www.pewresearch.org/short-reads/2026/09/10/about-8-in-10-americans-take-supplements-and-many-see-them-as-important-to-their-health/>
-3. MarketsandMarkets, Personalized Nutrition Market Report 2025–2030 — <https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html>
-4. Startuply, CLD-9 profile — <https://startuply.vc/startup/cld-9-jk5xgp>
+1. CU Boulder Leeds School of Business, "How Khushang Hirpara and CLD-9 are revolutionizing the supplement industry," 10 Dec 2024. https://www.colorado.edu/business/deming/news/2024/12/10/how-khushang-hirpara-and-cld-9-revolutionizing-supplement-industry
+2. Pew Research Center, "About 8 in 10 Americans take supplements," survey 6–12 Jul 2026. https://www.pewresearch.org/short-reads/2026/09/10/about-8-in-10-americans-take-supplements-and-many-see-them-as-important-to-their-health/
+3. MarketsandMarkets, Personalized Nutrition Market Report 2025–2030. https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html
+4. Startuply, CLD-9 profile. https://startuply.vc/startup/cld-9-jk5xgp

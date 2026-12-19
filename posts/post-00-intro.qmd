@@ -1,48 +1,57 @@
 ---
-title: "Interesting Is Not Enough: Why I Review What Could Be Built"
-subtitle: "Interesting is not enough. I review what could be built."
+title: "Interesting is not enough. I review what could be built."
 author: "Yusan Wong"
 date: 2026-12-18
-categories: [Start here]
-description: "Yusan Wong introduces @reviewer.inc: reviews of companies, ideas and research through five startup tests, then Part two builds and Part three failures."
-instagram: "https://www.instagram.com/p/DhF_Ibyjkq_/"
+categories: ["Start here"]
+description: "Why I review companies, ideas and research in public — and the five tests every review has to pass."
 draft: false
-toc: false
 ---
 
-::: {.callout-note appearance="simple"}
-This post accompanies [the first @reviewer.inc carousel on Instagram](https://www.instagram.com/p/DhF_Ibyjkq_/).
-:::
+*Start here · [Instagram post](https://www.instagram.com/p/DhF_Ibyjkq_/)*
 
-Most interesting things get a scroll and a like. I want to slow them down.
+Hi, I'm Yusan Wong.
 
-@reviewer.inc is where I dive deep into companies, ideas and research, with one aim: one day, to start a company that tackles a problem analysed here.
+This isn't really an account. It's me slowing interesting things down and
+diving deep into companies, ideas and research — because one day I want to
+start a company tackling a problem I've analysed here, and I don't want to
+build on claims I haven't checked.
 
-## Three parts
+Interesting is not enough. Plenty of things are interesting. The question I
+keep asking is: could this be built, who would pay for it, and what would
+break first?
 
-1. **Part one: the review.** What is the problem, who has it, and does the evidence hold up?
-2. **Part two: the smallest possible MVP.** Build the tiniest version that could test the idea.
-3. **Part three: what broke.** Failure is the most important part of learning, so it gets its own part.
+## The four suits
 
-## Four suits
+- **♦ Company Review** — is this a real business, or a good story?
+- **♣ Idea Review** — could this become a company worth building?
+- **♥ Research Review** — what do we actually know, and what is still a claim?
+- **♠ Wild Review** — anything that doesn't fit the other three. Yet.
 
-- ♦ **Company** reviews
-- ♣ **Idea** reviews
-- ♥ **Research** reviews
-- ♠ **Wild** reviews
+## The five tests
 
-## Five tests on every review
+Every review, whatever the suit, runs the same five tests:
 
-1. **Problem and customer:** who has the problem, and how badly?
-2. **Wedge:** what is the narrow way in?
-3. **Business model:** who pays, and for what?
-4. **Moat:** what gets harder to copy over time?
-5. **Execution:** what has to go right, and what could go wrong?
+1. **Problem and customer** — whose problem, and how painful is it?
+2. **Wedge** — what's the smallest way in?
+3. **Business model** — who pays, and why would they keep paying?
+4. **Moat** — what makes this defensible when others copy it?
+5. **Execution** — where does it get hard, and what would prove it works?
 
-## Evidence standard
+## The evidence standard
 
-- Announced ≠ reported.
-- Screening ≠ diagnosis.
-- Run rate ≠ revenue.
+Announced is not reported. Screening is not diagnosis. A run rate is not
+revenue. A forecast is not a fact. When a number matters, I'll tell you
+which of those it is — and in these deep dives, every claim carries its
+source so you can check me.
 
-Every review on this site keeps its claims table and numbered sources, so you can check my work.
+## Part one, part two, part three
+
+Reviewing is part one. Some reviews will get a part two, where I take a
+crack at the problem myself with the smallest possible MVP, and a part
+three, where I show what broke. Failure is the most important part of
+learning, so I'm building the failure in on purpose.
+
+Try. Fail. Learn.
+
+First up was a company selling how experts think. After that — you tell me.
+What should I review next?

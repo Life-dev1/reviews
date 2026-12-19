@@ -7,7 +7,7 @@ listing:
   - id: company
     contents: posts/*.qmd
     include:
-      categories: "Company"
+      categories: "♦ Company Review"
     sort: "date desc"
     type: default
     fields: [date, title, subtitle, description]

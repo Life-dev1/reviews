@@ -1,54 +1,69 @@
 ---
-title: "AfterQuery: AI Has Read the Internet. It Has Not Watched Experts Work."
-subtitle: "The scarce input is professional judgement, and AfterQuery sells its supply chain."
+title: "AfterQuery: AI has read the internet. It has not watched experts work."
 author: "Yusan Wong"
 date: 2026-12-18
-categories: [Company]
-description: "A Company Review of AfterQuery: expert judgement as the scarce AI input, what the announced $30M Series A does and does not prove, and where the moat could form."
-instagram: "https://www.instagram.com/p/DhF_ds2jnFh/"
+categories: ["♦ Company Review"]
+description: "The scarce input for AI may be professional judgement. AfterQuery is building its supply chain — here is the evidence, and the risks."
 draft: false
 ---
 
-::: {.callout-note appearance="simple"}
-♦ Company Review · Long version of [the @reviewer.inc carousel on Instagram](https://www.instagram.com/p/DhF_ds2jnFh/).
-:::
+*♦ Company Review · [Instagram carousel](https://www.instagram.com/p/DhF_ds2jnFh/)*
 
-**Thesis:** AI has read the internet. It has not watched experts work. The scarce input is professional judgement, and AfterQuery sells its supply chain.
+The scarce input for AI may no longer be text. It may be judgement.
+
+AfterQuery pays verified doctors, lawyers, engineers and analysts to
+externalise how they reason through messy professional problems, then sells
+that work to AI labs as reasoning traces, simulated work environments and
+evaluations. A model can learn what answers look like from the public web.
+How an expert sequences checks, weighs ambiguity, notices what's missing
+and recovers from a dead end is mostly tacit — and it isn't sitting in
+public text waiting to be scraped.
 
 ## Claims checked
 
-| Claim | Source | Verdict | How it's treated here |
-|---|---|---|---|
-| $30M Series A, $300M valuation (announced 9 Apr 2026, Altos Ventures lead) | [AfterQuery announcement via tracker](https://getleadwave.io/dossier/afterquery) [1] | Announced/confirmed | Stated as fact |
-| $100M revenue | [Company statement in Series A announcement](https://getleadwave.io/dossier/afterquery) [1] | Company-reported annualised run rate, not audited ARR | Not used as revenue |
-| $3.2B valuation (Sep 2026) | [Forbes report, via tracker](https://getleadwave.io/dossier/afterquery) [1] | Reported, not company-confirmed | Not used |
-| Customers incl. Nvidia, Legora | Public reporting summarised in [diligence summary](https://startup.genisisiq.com/afterquery-55aea6/) [2] | Reported | Described only as "frontier AI labs and large enterprises" |
-| "Most major AI labs" | Company claim (no independent source) | Attributed claim | Not stated as verified fact |
+| Claim | Source | Verdict |
+|---|---|---|
+| $30M Series A at a $300M valuation, announced 9 Apr 2026, led by Altos Ventures | [AfterQuery announcement via Business Wire](https://www.businesswire.com/news/home/20260409469482/en/AfterQuery-Raises-%2430-Million-Series-A-Round-at-%24300-Million-Valuation) | Announced by the company |
+| Passed $100M annual revenue run rate | [Company disclosure with the Series A](https://dealroom.co/news/127302-afterquery-hits-100m-run-rate-as-it-reveals-30m-series-a-backed-by-ai-la/) | Company-reported run rate, not audited ARR |
+| $3.2B valuation, Sep 2026 | Forbes report, via [TechCrunch](https://techcrunch.com/2026/09/01/afterquery-reportedly-becomes-y-combinators-fastest-ever-unicorn-now-valued-at-3-2b/) | Reported, not confirmed by the company |
+| Clients include Nvidia and Legora | [TechCrunch](https://techcrunch.com/2026/09/01/afterquery-reportedly-becomes-y-combinators-fastest-ever-unicorn-now-valued-at-3-2b/) | Reported (TechCrunch also names Motif Technologies) |
+| Nearly 100,000 verified professionals | [Company announcement coverage](https://dealroom.co/news/127302-afterquery-hits-100m-run-rate-as-it-reveals-30m-series-a-backed-by-ai-la/) | Company-reported |
 
-## Five tests
+## The five tests
 
-- **Problem/customer:** labs whose models answer but don't reason like practitioners.
-- **Wedge:** reasoning traces, simulated environments and evaluations from verified experts.
-- **Model:** high-value B2B data, environments and evals.
-- **Moat:** verified expert supply, quality control, workflow capture and buyer trust, not a list of experts.
-- **Execution:** customer concentration, expert economics, substitution by synthetic reasoning.
-- **Validation:** renewals and expansion, model improvement per dataset, margin after expert pay.
+- **Problem and customer.** Frontier labs and enterprise AI teams whose
+  models answer questions but don't yet reason like experienced practitioners.
+- **Wedge.** Expert judgement labs cannot scrape or easily hire at scale.
+- **Business model.** High-value B2B data, reinforcement-learning
+  environments and evaluation projects. Revenue quality depends on contract
+  concentration and margin after expert pay, not headline run rate.
+- **Moat.** A list of experts is not a moat. Verified supply, quality
+  control that catches plausible-but-wrong reasoning, workflow capture and
+  buyer trust might be.
+- **Execution.** Three risks decide whether this compounds: customer
+  concentration in a handful of huge labs; expert economics, because real
+  professionals are expensive; and substitution, if models learn to
+  generate good synthetic reasoning and the input gets cheaper.
+- **Validation test.** Renewals and expansion, measurable model improvement
+  per dataset, and gross margin after expert payment.
 
-## What this review does not claim
+## What I am not claiming
 
-- That the run rate is revenue.
-- That the reported $3.2B valuation is confirmed.
-- That the named customers are a complete list.
+That the $100M run rate is recurring revenue, that the $3.2B valuation is
+confirmed, or that any named client list is complete.
 
 ## Open questions
 
-- Gross margin after expert pay.
-- Renewal rates.
-- How fast synthetic reasoning erodes the scarcity of expert input.
+What does gross margin look like after expert pay? Do labs renew and expand,
+or churn once a dataset is absorbed? And how fast does synthetic reasoning
+erode the scarcity this business sells?
 
-**Part two candidate:** build a tiny expert-trace dataset in one niche and test whether a model measurably improves.
+Don't just ask: what will AI replace? Ask: what scarce input does AI now
+need — and who will supply it?
 
-## Sources
+## Bibliography
 
-1. AfterQuery Series A announcement (9 Apr 2026), summarised in Leadwave dossier — <https://getleadwave.io/dossier/afterquery>
-2. AfterQuery diligence summary (secondary tracker) — <https://startup.genisisiq.com/afterquery-55aea6/>
+1. AfterQuery, "AfterQuery Raises $30 Million Series A Round at $300 Million Valuation," Business Wire, 9 Apr 2026. https://www.businesswire.com/news/home/20260409469482/en/AfterQuery-Raises-%2430-Million-Series-A-Round-at-%24300-Million-Valuation
+2. Dealroom, "AfterQuery hits $100M run rate as it reveals $30M Series A," 10 Apr 2026. https://dealroom.co/news/127302-afterquery-hits-100m-run-rate-as-it-reveals-30m-series-a-backed-by-ai-la/
+3. SiliconANGLE, "AI training data startup AfterQuery nabs $30M investment," 10 Apr 2026. https://siliconangle.com/2026/04/10/ai-training-data-startup-afterquery-nabs-30m-investment/
+4. TechCrunch, "AfterQuery reportedly becomes Y Combinator's fastest-ever unicorn, now valued at $3.2B," 1 Sep 2026. https://techcrunch.com/2026/09/01/afterquery-reportedly-becomes-y-combinators-fastest-ever-unicorn-now-valued-at-3-2b/

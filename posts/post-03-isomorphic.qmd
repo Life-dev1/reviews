@@ -1,68 +1,86 @@
 ---
-title: "Isomorphic Labs: $5 Billion, Zero Human Trials"
-subtitle: "Investors bought an engine, not a drug. That only works if the engine compounds."
+title: "Isomorphic Labs: $5 billion, zero human trials"
 author: "Yusan Wong"
-date: 2026-12-19
-categories: [Company]
-description: "A Company Review of Isomorphic Labs: investors bought a drug-design engine before any human trial."
-instagram: ""
+date: 2026-12-21
+categories: ["♦ Company Review"]
+description: "Investors paid $5B for a drug-design engine before a single human trial. What exactly did they buy — and what would prove it works?"
 draft: true
 ---
 
-<!-- DRAFT. Before publishing: (1) add Instagram link, (2) re-check trial status (end-2026 expectation), (3) source the industry-norm figures, Hassabis quote and Merck partnership, (4) prefer original press release over the wfrv.com copy. -->
+*♦ Company Review*
 
-::: {.callout-note appearance="simple"}
-♦ Company Review · Long version of the @reviewer.inc carousel on Instagram.
-:::
+$5 billion. Zero human trials. What exactly did investors buy?
 
-**Thesis:** $5 billion. Zero human trials. Investors bought an engine, not a drug, and that only works if the engine compounds.
+Isomorphic Labs, spun out of DeepMind in 2021 after AlphaFold, is not
+betting on one medicine. It is building an engine — IsoDDE — that designs
+molecules in simulation, tests them, learns from every lab result, and
+repeats. The goal, in Demis Hassabis's words to Bloomberg, is "a platform
+to do hundreds of drugs a year."
+
+The problem it attacks is real. Bringing a drug to market typically takes
+10–15 years, costs on the order of $1.6–2.6 billion per approved drug once
+failures are counted, and roughly 90% of candidates that enter human trials
+never reach patients. AlphaFold predicted the structures of over 200
+million proteins. But predicting a shape is not proving a drug is safe and
+effective in people — that gap is what the money is funding.
 
 ## Claims checked
 
-| Claim | Source | Verdict | How it's treated here |
-|---|---|---|---|
-| $5B Series C announced 17 Nov 2026, co-led by Greenoaks and Sequoia, with a16z and Alphabet participating | [Isomorphic Labs announcement via PR Newswire](https://www.wfrv.com/business/press-releases/cision/20261117LN99897/isomorphic-labs-announces-5-billion-series-c-funding/) [1] | Announced | Stated as fact |
-| Largest private biotech venture round | [BioSpace](https://www.biospace.com/drug-development/isomorphic-labs-breaks-biotech-vc-fundraising-record-with-5b-series-c) [3] | Reported record | Described as "reportedly" |
-| ~$7.7B raised in total ($600M Mar 2025, $2.1B May 2026, $5B Nov 2026) | Company announcements, summarised by [TechCrunch](https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/) [2] | Announced rounds | Stated |
-| ~$50B valuation | [Bloomberg report 4 Nov 2026, via Dealroom](https://dealroom.co/news/161156-deepmind-spinout-isomorphic-labs-eyes-40b-valuation-up-from-2-1b-round-i/) [4]; company declined to comment ([WSJ](https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8) [5]) | Reported, not confirmed | "Reported, not confirmed" |
-| No molecule in human trials; first trials expected by end-2026 | [TechCrunch](https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/) [2]; [BioSpace](https://www.biospace.com/drug-development/isomorphic-labs-breaks-biotech-vc-fundraising-record-with-5b-series-c) [3] | True as of Nov 2026; no confirmed date | Central framing |
-| AlphaFold has predicted 200M+ protein structures | [Google DeepMind](https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/) [6]; [EMBL-EBI](https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million) [7] | Predicted, not experimentally solved | "Predicted" |
-| Drug development takes 10–15 years and $1.3–2.6B, with ~90% trial failure | Industry-standard ranges (source needed) | Industry norms | Attributed as industry norms |
-| Partners include Eli Lilly, Novartis and J&J | [Dealroom](https://dealroom.co/news/161156-deepmind-spinout-isomorphic-labs-eyes-40b-valuation-up-from-2-1b-round-i/) [4]; Merck: source needed | Reported partnerships | Named |
-| Internal and partnered preclinical programmes (oncology, immunology) | [Series C announcement](https://www.wfrv.com/business/press-releases/cision/20261117LN99897/isomorphic-labs-announces-5-billion-series-c-funding/) [1] | Company-reported positive preclinical results, no data disclosed | "20+ programmes reported" |
-| "Hundreds of drugs a year" | Demis Hassabis, stated goal (source needed) | Goal, not result | Quoted as a goal |
-| IsoDDE drug-design engine | [Series C announcement](https://www.wfrv.com/business/press-releases/cision/20261117LN99897/isomorphic-labs-announces-5-billion-series-c-funding/) [1] | Company description | "Engine" framing |
+| Claim | Source | Verdict |
+|---|---|---|
+| $5B Series C announced 17 Nov 2026, co-led by Greenoaks and Sequoia, with a16z and Alphabet participating | [Isomorphic Labs announcement](https://www.wfrv.com/business/press-releases/cision/20261117LN99897/isomorphic-labs-announces-5-billion-series-c-funding/) | Announced by the company |
+| Largest private biotech venture round | [BioSpace](https://www.biospace.com/drug-development/isomorphic-labs-breaks-biotech-vc-fundraising-record-with-5b-series-c) | Reported record |
+| ~$7.7B total raised ($600M Mar 2025, $2.1B May 2026, $5B Nov 2026) | Company announcements via [TechCrunch](https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/) | Announced rounds |
+| ~$50B valuation | [Bloomberg report, 4 Nov 2026, via Dealroom](https://dealroom.co/news/161156-deepmind-spinout-isomorphic-labs-eyes-40b-valuation-up-from-2-1b-round-i/); company declined to comment ([WSJ](https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8)) | Reported, not confirmed |
+| No drug candidate in human trials yet; first trials expected by end of 2026 (Hassabis, Jan 2026), no updated date given in November | [TechCrunch](https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/); [NDTV/Bloomberg](https://www.ndtv.com/world-news/alphabets-isomorphic-labs-raises-5-billion-in-sequoia-led-funding-round-12340127/amp/1) | True as of the November raise; in November Hassabis declined to give an updated trial target and said there would be more to announce in 2027 |
+| AlphaFold: 200M+ protein structures | [Google DeepMind](https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/); [EMBL-EBI](https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million) | Predicted structures, not experimentally solved |
+| 10–15 years, ~$2.6B per approved drug, ~90% clinical failure | DiMasi et al. 2016 (Tufts CSDD), summarised [here](https://visionlifesciences.com/insights/drug-development-stages-guide) | Industry norms, contested methodology — not Isomorphic results |
+| Pharma partners include Lilly, Novartis and J&J | [Dealroom/Bloomberg summary](https://dealroom.co/news/161156-deepmind-spinout-isomorphic-labs-eyes-40b-valuation-up-from-2-1b-round-i/) | Reported partnerships |
+| Merck research collaboration (oncology target, upfront + milestones + royalties) | [Merck announcement, 19 Nov 2026](https://www.merck.com/news/merck-and-isomorphic-labs-enter-strategic-research-collaboration) | Announced by Merck |
+| 20+ programs underway; positive preclinical results in oncology/immunology | Hassabis to Bloomberg via [NDTV](https://www.ndtv.com/world-news/alphabets-isomorphic-labs-raises-5-billion-in-sequoia-led-funding-round-12340127/amp/1); [company announcement](https://www.wfrv.com/business/press-releases/cision/20261117LN99897/isomorphic-labs-announces-5-billion-series-c-funding/) | Company-reported; no data disclosed |
+| "Hundreds of drugs a year" | Hassabis to Bloomberg via [NDTV](https://www.ndtv.com/world-news/alphabets-isomorphic-labs-raises-5-billion-in-sequoia-led-funding-round-12340127/amp/1) | Stated goal, not a result |
 
-## Five tests
+## The five tests
 
-- **Problem/customer:** pharma partners that need better candidates; ultimately patients. The payer is split.
-- **Wedge:** AlphaFold talent, data and compute, plus partner lab data.
-- **Model:** milestones and royalties plus its own pipeline; revenue depends on milestones triggering.
-- **Moat:** proprietary experimental data from its own design–test loop.
-- **Execution:** translation to humans, the clinical and regulatory clock, milestone revenue.
-- **Validation:** first human trial, Phase 1 safety, cycle time and failure rate against industry norms.
+- **Problem and customer.** Pharma partners who need better candidates
+  faster, and ultimately patients. The payer is split: partners pay for
+  discovery; health systems pay only if trials succeed.
+- **Wedge.** AlphaFold talent, data and compute, plus partner lab data —
+  Merck's collaboration explicitly feeds proprietary datasets into IsoDDE.
+- **Business model.** Partner upfronts, milestones and royalties, plus its
+  own pipeline. Revenue quality depends on milestones actually triggering.
+- **Moat.** Talent and compute are not a moat; money can rent both.
+  Proprietary experimental data from its own design–test loop might be.
+- **Execution.** Translation to humans (simulation ranks molecules; it
+  cannot prove safety), the clinical and regulatory clock, and milestone
+  revenue that only arrives when programs progress.
+- **Validation test.** First candidate into human trials, Phase 1 safety,
+  and any sign that cycle time or failure rate beats industry norms.
 
-## What this review does not claim
+## What I am not claiming
 
-- That the valuation is fact.
-- That AlphaFold "solved" protein folding.
-- Any efficacy.
-- Any trial dates.
+That the ~$50B valuation is confirmed, that AlphaFold "solved" protein
+folding in the experimental sense, or any efficacy for any candidate. None
+has been given to a patient.
 
 ## Open questions
 
-- When the first trial starts.
-- Milestone revenue to date.
-- How much partner data is exclusive.
+When does the first trial actually start — the end-2026 expectation is
+nearly due? How much milestone revenue has landed? How exclusive is the
+partner data feeding the engine?
 
-**Part two candidate:** none direct, since drug discovery can't be MVP'd. A Part two could test an adjacent wedge, such as literature or assay-data tooling.
+Don't just ask: can AI discover drugs? Ask: what evidence would prove the
+engine works — and when?
 
-## Sources
+## Bibliography
 
-1. Isomorphic Labs, "$5 Billion Series C funding" announcement via PR Newswire (17 Nov 2026) — <https://www.wfrv.com/business/press-releases/cision/20261117LN99897/isomorphic-labs-announces-5-billion-series-c-funding/>
-2. TechCrunch, "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials" (17 Nov 2026) — <https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/>
-3. BioSpace, "Isomorphic Labs breaks biotech VC fundraising record with $5B series C" (Nov 2026) — <https://www.biospace.com/drug-development/isomorphic-labs-breaks-biotech-vc-fundraising-record-with-5b-series-c>
-4. Bloomberg valuation report (4 Nov 2026), summarised by Dealroom — <https://dealroom.co/news/161156-deepmind-spinout-isomorphic-labs-eyes-40b-valuation-up-from-2-1b-round-i/>
-5. Wall Street Journal, "Biology Is Outsmarting Investors Betting Billions on AI Drugs" (Nov 2026) — <https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8>
-6. Google DeepMind, "AlphaFold reveals the structure of the protein universe" (28 Jul 2022) — <https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/>
-7. EMBL-EBI, "AlphaFold predicts structure of almost every catalogued protein" (2022) — <https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million>
+1. Isomorphic Labs, "$5 Billion Series C funding" announcement, 17 Nov 2026. https://www.wfrv.com/business/press-releases/cision/20261117LN99897/isomorphic-labs-announces-5-billion-series-c-funding/
+2. TechCrunch, "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials," 17 Nov 2026. https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/
+3. BioSpace, "Isomorphic Labs breaks biotech VC fundraising record with $5B series C," Nov 2026. https://www.biospace.com/drug-development/isomorphic-labs-breaks-biotech-vc-fundraising-record-with-5b-series-c
+4. Bloomberg valuation reporting (Oct–Nov 2026), summarised by Dealroom, 4 Nov 2026. https://dealroom.co/news/161156-deepmind-spinout-isomorphic-labs-eyes-40b-valuation-up-from-2-1b-round-i/
+5. Wall Street Journal, "Biology Is Outsmarting Investors Betting Billions on AI Drugs," Nov 2026. https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8
+6. Merck, "Merck and Isomorphic Labs Enter Strategic Research Collaboration," 19 Nov 2026. https://www.merck.com/news/merck-and-isomorphic-labs-enter-strategic-research-collaboration
+7. NDTV/Bloomberg, "Alphabet's Isomorphic Labs Raises $5 Billion," Nov 2026. https://www.ndtv.com/world-news/alphabets-isomorphic-labs-raises-5-billion-in-sequoia-led-funding-round-12340127/amp/1
+8. Google DeepMind, "AlphaFold reveals the structure of the protein universe," 28 Jul 2022. https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/
+9. EMBL-EBI, "AlphaFold predicts structure of almost every catalogued protein," 2022. https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million
+10. DiMasi, Grabowski & Hansen (2016), Tufts CSDD cost estimates, summarised in Vision Lifesciences drug-development guide. https://visionlifesciences.com/insights/drug-development-stages-guide
