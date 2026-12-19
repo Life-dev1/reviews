@@ -4,10 +4,15 @@ author: "Yusan Wong"
 date: 2026-12-19
 categories: ["♦ Company Review"]
 description: "Software can recommend a formula for one person. Making one unit of it is the hard part. CLD-9 built a car-sized machine to try."
+underline: "factory problem"
+instagram: "https://www.instagram.com/p/DhGHtD3jr3y/"
+signal:
+  figure: "78%"
+  label: "of US adults take supplements (survey, Jul 2026, n=3,554)"
+  source: "Pew Research Center"
+  url: "https://www.pewresearch.org/short-reads/2026/09/10/about-8-in-10-americans-take-supplements-and-many-see-them-as-important-to-their-health/"
 draft: false
 ---
-
-*♦ Company Review · [Instagram carousel](https://www.instagram.com/p/DhGHtD3jr3y/)*
 
 Personalised medicine is usually framed as a data problem. CLD-9 is betting
 it's also a factory problem.

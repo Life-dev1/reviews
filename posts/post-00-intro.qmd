@@ -4,12 +4,12 @@ author: "Yusan Wong"
 date: 2026-12-18
 categories: ["Start here"]
 description: "Why I review companies, ideas and research in public — and the five tests every review has to pass."
+underline: "what could be built"
+instagram: "https://www.instagram.com/p/DhF_Ibyjkq_/"
 draft: false
 aliases:
   - ../about.html
 ---
-
-*Start here · [Instagram post](https://www.instagram.com/p/DhF_Ibyjkq_/)*
 
 Hi, I'm Yusan Wong.
 
@@ -53,7 +53,7 @@ crack at the problem myself with the smallest possible MVP, and a part
 three, where I show what broke. Failure is the most important part of
 learning, so I'm building the failure in on purpose.
 
-Try. Fail. Learn.
+[Try. Fail. Learn.]{.rv-note}
 
 First up was a company selling how experts think. After that — you tell me.
 What should I review next?

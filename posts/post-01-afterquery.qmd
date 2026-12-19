@@ -4,10 +4,15 @@ author: "Yusan Wong"
 date: 2026-12-18
 categories: ["♦ Company Review"]
 description: "The scarce input for AI may be professional judgement. AfterQuery is building its supply chain — here is the evidence, and the risks."
+underline: "watched experts work"
+instagram: "https://www.instagram.com/p/DhF_ds2jnFh/"
+signal:
+  figure: '\$30M'
+  label: 'Series A at a \$300M valuation, announced 9 Apr 2026'
+  source: "AfterQuery via Business Wire"
+  url: "https://www.businesswire.com/news/home/20260409469482/en/AfterQuery-Raises-%2430-Million-Series-A-Round-at-%24300-Million-Valuation"
 draft: false
 ---
-
-*♦ Company Review · [Instagram carousel](https://www.instagram.com/p/DhF_ds2jnFh/)*
 
 The scarce input for AI may no longer be text. It may be judgement.
 

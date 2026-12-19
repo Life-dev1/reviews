@@ -1,0 +1,15 @@
+<% if (items.length === 0) { %>
+<p class="rv-empty">First review in this suit is coming soon.</p>
+<% } %>
+<div class="rv-cards">
+<% for (const item of items) {
+  const cat = (item.categories || [])[0] || '';
+  const suit = {'♦':'company','♣':'idea','♥':'research','♠':'wild'}[cat.charAt(0)] || 'intro'; %>
+<a class="rv-card c-<%= suit %>" href="<%- item.path %>">
+  <span class="rv-card-kicker"><%= cat %></span>
+  <span class="rv-card-title"><%= item.title %></span>
+  <span class="rv-card-desc"><%= item.description %></span>
+  <span class="rv-card-date"><%= item.date %></span>
+</a>
+<% } %>
+</div>

@@ -1,0 +1,23 @@
+<header id="title-block-header" class="rv-header">
+<span class="rv-cats" hidden>$for(categories)$<span>$categories$</span>$endfor$</span>
+$if(categories)$
+<p class="rv-kicker">$for(categories)$$categories$$endfor$</p>
+$endif$
+$if(title)$
+<h1 class="title"$if(underline)$ data-underline="$underline$"$endif$>$title$</h1>
+$endif$
+$if(subtitle)$
+<p class="rv-manifesto">$subtitle$</p>
+$endif$
+$if(date)$
+<p class="rv-meta">$if(author)$$for(author)$$author$$endfor$ · $endif$$date$$if(instagram)$ · <a href="$instagram$">Instagram carousel</a>$endif$</p>
+$endif$
+$if(signal)$
+<div class="rv-sticky" role="note" aria-label="Key figure">
+  <span class="rv-tape" aria-hidden="true"></span>
+  <span class="rv-figure">$signal.figure$</span>
+  <span class="rv-label">$signal.label$</span>
+  <span class="rv-source">Source: <a href="$signal.url$">$signal.source$</a></span>
+</div>
+$endif$
+</header>

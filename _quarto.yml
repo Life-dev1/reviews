@@ -21,11 +21,17 @@ website:
         text: Notebook
       - href: https://yusan.me/
         text: Portfolio
-  page-footer: "© Yusan Wong · Companion to @reviewer.inc · Built with Quarto"
+  page-footer:
+    center: "Reviewing is part one. Building is part two. · [@reviewer.inc](https://www.instagram.com/reviewer.inc/) · © Yusan Wong"
 
 format:
   html:
     theme: cosmo
     css: styles.css
+    template-partials:
+      - _partials/title-block.html
+    include-after-body: _suit.html
     toc: true
+    toc-title: "On this page"
+    from: markdown+autolink_bare_uris
     number-sections: false

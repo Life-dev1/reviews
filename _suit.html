@@ -1,0 +1,20 @@
+<script>
+(function () {
+  var map = { '♦': 'company', '♣': 'idea', '♥': 'research', '♠': 'wild' };
+  var cats = document.querySelector('.rv-cats');
+  var suit = 'intro';
+  if (cats) { var t = cats.textContent.trim(); for (var k in map) if (t.indexOf(k) === 0) suit = map[k]; }
+  document.body.classList.add('suit-' + suit);
+  // Suit symbol spans in kicker and headings
+  document.querySelectorAll('.rv-kicker, .rv-card-kicker, h2').forEach(function (el) {
+    el.innerHTML = el.innerHTML.replace(/^(\s*)([♦♣♥♠])/, '$1<span class="rv-sym">$2</span>');
+  });
+  // Crayon underline under the key phrase of the title
+  var h = document.querySelector('h1.title[data-underline]');
+  if (h) {
+    var phrase = h.getAttribute('data-underline');
+    var i = h.innerHTML.indexOf(phrase);
+    if (i >= 0) h.innerHTML = h.innerHTML.slice(0, i) + '<span class="rv-crayon">' + phrase + '</span>' + h.innerHTML.slice(i + phrase.length);
+  }
+})();
+</script>

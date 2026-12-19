@@ -1,26 +1,50 @@
 ---
 title: "Reviews"
 subtitle: "Interesting is not enough. I review what could be built."
+underline: "Reviews"
 description: "Source-checked reviews of companies, ideas and research, companion to @reviewer.inc on Instagram."
 toc: false
 listing:
   - id: company
     contents: posts/*.qmd
-    include:
-      categories: "♦ Company Review"
+    include: { categories: "♦ Company Review" }
     sort: "date desc"
-    type: default
-    fields: [date, title, subtitle, description]
-    categories: false
+    template: _templates/cards.ejs
+  - id: idea
+    contents: posts/*.qmd
+    include: { categories: "♣ Idea Review" }
+    sort: "date desc"
+    template: _templates/cards.ejs
+  - id: research
+    contents: posts/*.qmd
+    include: { categories: "♥ Research Review" }
+    sort: "date desc"
+    template: _templates/cards.ejs
+  - id: wild
+    contents: posts/*.qmd
+    include: { categories: "♠ Wild Review" }
+    sort: "date desc"
+    template: _templates/cards.ejs
 ---
 
-Each review here is the long version of a [@reviewer.inc](https://www.instagram.com/reviewer.inc/) carousel: every claim checked against its source, with a verdict on what the evidence does and does not show, the five tests, open questions and a numbered bibliography.
+The long versions of the [@reviewer.inc](https://www.instagram.com/reviewer.inc/) carousels: every claim checked against its source, five tests, open questions and a numbered bibliography. New here? [Start here](posts/post-00-intro.qmd).
 
-New here? [Start with why I review what could be built](posts/post-00-intro.qmd).
-
-Reviews are grouped by suit: ♦ Company, ♣ Idea, ♥ Research, ♠ Wild.
-
-## ♦ Company reviews {.suit-heading}
+## ♦ Company Review {.rv-suit-heading .company}
 
 :::{#company}
+:::
+
+## ♣ Idea Review {.rv-suit-heading .idea}
+
+:::{#idea}
+:::
+
+## ♥ Research Review {.rv-suit-heading .research}
+
+:::{#research}
+:::
+
+## ♠ Wild Review {.rv-suit-heading .wild}
+
+:::{#wild}
 :::
