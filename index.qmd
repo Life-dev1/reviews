@@ -1,0 +1,26 @@
+---
+title: "Reviews"
+subtitle: "Interesting is not enough. I review what could be built."
+description: "Source-checked reviews of companies, ideas and research, companion to @reviewer.inc on Instagram."
+toc: false
+listing:
+  - id: company
+    contents: posts/*.qmd
+    include:
+      categories: "Company"
+    sort: "date desc"
+    type: default
+    fields: [date, title, subtitle, description]
+    categories: false
+---
+
+Each review here is the long version of a [@reviewer.inc](https://www.instagram.com/reviewer.inc/) carousel: every claim checked against its source, with a verdict on what the evidence does and does not show, the five tests, open questions and a numbered bibliography.
+
+New here? [Start with why I review what could be built](posts/post-00-intro.qmd).
+
+Reviews are grouped by suit: ♦ Company, ♣ Idea, ♥ Research, ♠ Wild.
+
+## ♦ Company reviews {.suit-heading}
+
+:::{#company}
+:::

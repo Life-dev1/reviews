@@ -1,0 +1,22 @@
+@import url('https://api.fontshare.com/v2/css?f[]=zodiak@400,500,700&f[]=switzer@400,500,600&display=swap');
+:root { --bg:#f4f1ea; --surface:#faf8f3; --ink:#1c1f23; --muted:#5b6068; --line:#d6cfc2; --accent:#b5491c; }
+body { background: var(--bg); color: var(--ink); font-family: 'Switzer','Helvetica Neue',sans-serif; line-height:1.65; }
+h1,h2,h3,.title,.navbar-title { font-family: 'Zodiak',Georgia,serif; font-weight:500; }
+a { color: var(--accent); }
+.navbar { background: var(--surface) !important; border-bottom:1px solid var(--line); }
+.navbar, .navbar a, .navbar-title, .nav-link { color: var(--ink) !important; }
+.subtitle { color: var(--muted); font-size:1.2rem; }
+table { font-size: .9rem; }
+.table > :not(caption) > * > * { background: transparent; }
+.callout { background: var(--surface); }
+.listing-category, .quarto-category { border-color: var(--accent) !important; color: var(--accent) !important; }
+.suit-heading { margin-top: 2.5rem; border-bottom: 1px solid var(--line); padding-bottom:.3rem; }
+main table, .quarto-container table { display: block; overflow-x: auto; max-width: 100%; }
+main td, main th { min-width: 7.5rem; }
+main a { overflow-wrap: anywhere; }
+.nav-footer, footer.footer { background: var(--surface) !important; border-top:1px solid var(--line); }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#15171a; --surface:#1f2226; --ink:#ece8e0; --muted:#a3a8b0; --line:#30343a; --accent:#e0703a; }
+  .table, table { color: var(--ink); }
+  .callout, .callout * { color: var(--ink); }
+}

@@ -1,0 +1,51 @@
+---
+title: "CLD-9: Personalised Medicine Has a Factory Problem"
+subtitle: "Software can recommend a formula for one person; making one unit of it is the hard part."
+author: "Yusan Wong"
+date: 2026-12-19
+categories: [Company]
+description: "A Company Review of CLD-9: making one supplement formula for one person, the evidence checked, and why personalised is not the same as proven."
+instagram: "https://www.instagram.com/p/DhGHtD3jr3y/"
+draft: false
+---
+
+::: {.callout-note appearance="simple"}
+♦ Company Review · Long version of [the @reviewer.inc carousel on Instagram](https://www.instagram.com/p/DhGHtD3jr3y/). CLD-9 on Instagram: [@cld9.ai](https://www.instagram.com/cld9.ai/).
+:::
+
+**Thesis:** Personalised medicine has a factory problem. Software can recommend a formula for one person; making one unit of it is the hard part.
+
+## Claims checked
+
+| Claim | Source | Verdict | How it's treated here |
+|---|---|---|---|
+| Car-sized robotic machine, thousands of custom parts, years in stealth | [CU Boulder Leeds School of Business](https://www.colorado.edu/business/deming/news/2024/12/10/how-khushang-hirpara-and-cld-9-revolutionizing-supplement-industry) [1]; founder video | Founder/company-reported, publicly covered | Described as their build, not validated performance |
+| "Compound new drugs at 1000x speed" | Founder statement (no independent source) | Aspiration | Not used; a pharma leap is treated as option value only |
+| Clinical efficacy of personalised supplements | No clinical evidence found | Not established | Explicitly not implied: personalised ≠ proven |
+| 78% of US adults take supplements | [Pew Research Center, survey 6–12 Jul 2026, n=3,554](https://www.pewresearch.org/short-reads/2026/09/10/about-8-in-10-americans-take-supplements-and-many-see-them-as-important-to-their-health/) [2] | Survey finding | Stated with source |
+| Personalised nutrition $15.8B (2025) → $30.9B (2030), 14.4% CAGR | [MarketsandMarkets report](https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html) [3] | Forecast | Labelled as a forecast |
+| Traction, revenue, users | [Startuply CLD-9 profile](https://startuply.vc/startup/cld-9-jk5xgp) [4] | Founder-reported only | No numbers used |
+
+## Five tests
+
+- **Problem/customer:** health optimisers who want a personal stack; brands that can't make unique SKUs.
+- **Wedge:** a flexible factory for segments of one.
+- **Model:** direct-to-consumer subscription today; manufacturing-as-a-service tomorrow.
+- **Moat:** robotics know-how, formulation data, retention and unit economics, not a "personalised" label.
+- **Execution:** trust, acquisition cost and quality control per unique formula, regulation.
+- **Validation:** repeat purchase, gross margin per formula, felt or measured benefit.
+
+## Open questions
+
+- Repeat-purchase rate.
+- Quality-control failure rate.
+- Whether manufacturing-as-a-service is real demand.
+
+**Part two candidate:** the smallest possible personalised-stack MVP (a quiz plus manual compounding) to test willingness to pay for "made for one".
+
+## Sources
+
+1. CU Boulder Leeds School of Business, "How Khushang Hirpara and CLD-9 are revolutionizing the supplement industry" (10 Dec 2024) — <https://www.colorado.edu/business/deming/news/2024/12/10/how-khushang-hirpara-and-cld-9-revolutionizing-supplement-industry>
+2. Pew Research Center, "About 8 in 10 Americans take supplements" (survey Jul 2026) — <https://www.pewresearch.org/short-reads/2026/09/10/about-8-in-10-americans-take-supplements-and-many-see-them-as-important-to-their-health/>
+3. MarketsandMarkets, Personalized Nutrition Market Report 2025–2030 — <https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html>
+4. Startuply, CLD-9 profile — <https://startuply.vc/startup/cld-9-jk5xgp>

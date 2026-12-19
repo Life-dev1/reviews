@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Reviews"
+  site-url: https://yusan.me/reviews/
+  description: "Source-checked reviews of companies, ideas and research by Yusan Wong, companion to @reviewer.inc on Instagram."
+  draft-mode: gone
+  open-graph: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Reviews
+      - href: posts/post-00-intro.qmd
+        text: Start here
+    right:
+      - href: https://www.instagram.com/reviewer.inc/
+        text: Instagram
+      - href: https://yusan.me/research-notebook/
+        text: Notebook
+      - href: https://yusan.me/
+        text: Portfolio
+  page-footer: "© Yusan Wong · Companion to @reviewer.inc · Built with Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    number-sections: false

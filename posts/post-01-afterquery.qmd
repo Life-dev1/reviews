@@ -1,0 +1,54 @@
+---
+title: "AfterQuery: AI Has Read the Internet. It Has Not Watched Experts Work."
+subtitle: "The scarce input is professional judgement, and AfterQuery sells its supply chain."
+author: "Yusan Wong"
+date: 2026-12-18
+categories: [Company]
+description: "A Company Review of AfterQuery: expert judgement as the scarce AI input, what the announced $30M Series A does and does not prove, and where the moat could form."
+instagram: "https://www.instagram.com/p/DhF_ds2jnFh/"
+draft: false
+---
+
+::: {.callout-note appearance="simple"}
+♦ Company Review · Long version of [the @reviewer.inc carousel on Instagram](https://www.instagram.com/p/DhF_ds2jnFh/).
+:::
+
+**Thesis:** AI has read the internet. It has not watched experts work. The scarce input is professional judgement, and AfterQuery sells its supply chain.
+
+## Claims checked
+
+| Claim | Source | Verdict | How it's treated here |
+|---|---|---|---|
+| $30M Series A, $300M valuation (announced 9 Apr 2026, Altos Ventures lead) | [AfterQuery announcement via tracker](https://getleadwave.io/dossier/afterquery) [1] | Announced/confirmed | Stated as fact |
+| $100M revenue | [Company statement in Series A announcement](https://getleadwave.io/dossier/afterquery) [1] | Company-reported annualised run rate, not audited ARR | Not used as revenue |
+| $3.2B valuation (Sep 2026) | [Forbes report, via tracker](https://getleadwave.io/dossier/afterquery) [1] | Reported, not company-confirmed | Not used |
+| Customers incl. Nvidia, Legora | Public reporting summarised in [diligence summary](https://startup.genisisiq.com/afterquery-55aea6/) [2] | Reported | Described only as "frontier AI labs and large enterprises" |
+| "Most major AI labs" | Company claim (no independent source) | Attributed claim | Not stated as verified fact |
+
+## Five tests
+
+- **Problem/customer:** labs whose models answer but don't reason like practitioners.
+- **Wedge:** reasoning traces, simulated environments and evaluations from verified experts.
+- **Model:** high-value B2B data, environments and evals.
+- **Moat:** verified expert supply, quality control, workflow capture and buyer trust, not a list of experts.
+- **Execution:** customer concentration, expert economics, substitution by synthetic reasoning.
+- **Validation:** renewals and expansion, model improvement per dataset, margin after expert pay.
+
+## What this review does not claim
+
+- That the run rate is revenue.
+- That the reported $3.2B valuation is confirmed.
+- That the named customers are a complete list.
+
+## Open questions
+
+- Gross margin after expert pay.
+- Renewal rates.
+- How fast synthetic reasoning erodes the scarcity of expert input.
+
+**Part two candidate:** build a tiny expert-trace dataset in one niche and test whether a model measurably improves.
+
+## Sources
+
+1. AfterQuery Series A announcement (9 Apr 2026), summarised in Leadwave dossier — <https://getleadwave.io/dossier/afterquery>
+2. AfterQuery diligence summary (secondary tracker) — <https://startup.genisisiq.com/afterquery-55aea6/>
