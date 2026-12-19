@@ -15,8 +15,23 @@ main table, .quarto-container table { display: block; overflow-x: auto; max-widt
 main td, main th { min-width: 7.5rem; }
 main a { overflow-wrap: anywhere; }
 .nav-footer, footer.footer { background: var(--surface) !important; border-top:1px solid var(--line); }
+.quarto-listing .listing-title, .quarto-listing .listing-title a, .quarto-listing .listing-description a { color: var(--ink); }
+
 @media (prefers-color-scheme: dark) {
   :root { --bg:#15171a; --surface:#1f2226; --ink:#ece8e0; --muted:#a3a8b0; --line:#30343a; --accent:#e0703a; }
-  .table, table { color: var(--ink); }
-  .callout, .callout * { color: var(--ink); }
+  body, main, p, li, td, th, h1, h2, h3, h4, .title, .quarto-title .title,
+  .listing-title, .listing-description, .listing-subtitle, .description,
+  .quarto-title-meta-contents, .callout, .callout *, .table, table { color: var(--ink) !important; }
+  .listing-date, .listing-author, .subtitle, .quarto-title-meta-heading, .text-muted,
+  .nav-footer, .nav-footer *, .sidebar nav[role=doc-toc] a, #TOC a, #toc-title, figcaption { color: var(--muted) !important; }
+  #TOC a.active { color: var(--accent) !important; }
+  a, a *, .listing-title a { color: inherit; }
+  main p a, main li a, main td a, .callout a { color: var(--accent) !important; }
+  .quarto-post .body a, .quarto-post a { color: inherit; }
+  hr, .quarto-post, .list.quarto-listing-default > div, .table > :not(caption) > * > *, h2 { border-color: var(--line) !important; }
+  .navbar .navbar-toggler-icon { filter: invert(1); }
+  .navbar-collapse, .dropdown-menu, #quarto-search-results, .aa-Panel { background: var(--surface) !important; color: var(--ink) !important; }
+  code { color: var(--accent); background: var(--surface); }
+  .quarto-listing a, .quarto-listing a * { color: var(--ink) !important; }
+  .quarto-listing .listing-date, .quarto-listing .listing-subtitle { color: var(--muted) !important; }
 }
