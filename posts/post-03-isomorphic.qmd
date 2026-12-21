@@ -5,12 +5,12 @@ date: 2026-12-21
 categories: ["♦ Company Review"]
 description: "Investors paid $5B for a drug-design engine before a single human trial. What exactly did they buy — and what would prove it works?"
 underline: "zero human trials"
+instagram: "https://www.instagram.com/p/DhIUM2lDHJb/"
 signal:
   figure: '\$5B'
   label: "Series C announced 17 Nov 2026"
   source: "Isomorphic Labs announcement"
   url: "https://www.wfrv.com/business/press-releases/cision/20261117LN99897/isomorphic-labs-announces-5-billion-series-c-funding/"
-draft: true
 ---
 
 $5 billion. Zero human trials. What exactly did investors buy?
