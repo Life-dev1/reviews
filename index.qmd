@@ -27,7 +27,7 @@ listing:
     template: _templates/cards.ejs
 ---
 
-The long versions of the [@reviewer.inc](https://www.instagram.com/reviewer.inc/) carousels: every claim checked against its source, five tests, open questions and a numbered bibliography. New here? [Start here](posts/post-00-intro.qmd).
+The long versions of the [@reviewer.inc](https://www.instagram.com/reviewer.inc/) carousels: every claim checked against its source, a different question for each suit, and a numbered bibliography. New here? [Start here](posts/post-00-intro.qmd).
 
 ## ♦ Company Review {.rv-suit-heading .company}
 
