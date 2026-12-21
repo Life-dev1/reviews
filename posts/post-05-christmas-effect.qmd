@@ -1,0 +1,81 @@
+---
+title: "The Christmas effect: home for Christmas, follow-up in January?"
+author: "Yusan Wong"
+date: 2026-12-25
+categories: ["♥ Research Review"]
+description: "Discharged home over the December holidays, patients are less likely to see a doctor within a week — and more likely to be back. The gap is continuity, and continuity could be the product."
+draft: true
+---
+
+*♥ Research Review*
+
+Home for Christmas. Follow-up in January?
+
+Know someone discharged home for the holidays? The follow-up appointment is
+the gift.
+
+In Ontario (2002–2016), people discharged home after an urgent admission
+during the two-week December holiday period were less likely to see a
+physician within 7 days than in control periods in late November and
+January: 36.3% vs 47.8%. Death or readmission — an emergency visit or
+urgent rehospitalisation — within 30 days was 25.9% vs 24.7%.
+
+That is association, not proof: the study did not test whether missed
+follow-up caused the returns. But the pattern is hard to ignore, and it is
+not just winter: cardiac deaths outside hospital also rose over Christmas in
+New Zealand, in summer.
+
+## Claims checked
+
+| Claim | Source | Verdict |
+|---|---|---|
+| Ontario: 217,305 patients discharged home after urgent admission in the two-week December holiday period vs 453,641 in late-November/January controls, 2002–2016 | [Lapointe-Shaw et al., BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Verified; "holiday period" is the Ontario school-calendar break, not a fixed 25 Dec–7 Jan |
+| Physician follow-up within 7 days: 36.3% vs 47.8%; within 14 days: 59.5% vs 68.7% | [BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Verified |
+| 30-day death or readmission (ED visit or urgent rehospitalisation): 25.9% vs 24.7% | [BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Verified as a composite — mostly ED returns, not a death rate |
+| Per 100,000 holiday discharges: 2,999 fewer follow-ups within 14 days; 26 excess deaths and 188 excess admissions attributed by the model | [BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Model-attributed estimate from observational data |
+| The authors did not test whether reduced follow-up causes the returns | [BMJ 2018, discussion and limitations](https://pmc.ncbi.nlm.nih.gov/articles/PMC6287120/) | Association, not causation |
+| US: cardiac deaths spike at Christmas and New Year, especially out of hospital — 4.65% more than expected in the dead-on-arrival / ED / outpatient subgroup | [Phillips et al., Circulation 2004](https://pubmed.ncbi.nlm.nih.gov/15596560/) | Verified for that subgroup only, not all cardiac deaths |
+| New Zealand, where Christmas is summer: 4.2% excess cardiac deaths outside a medical facility, about 4 extra deaths a year; no significant overall effect | [Knight et al., JAHA 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5210403/) | Verified for the out-of-facility subgroup; cold weather alone cannot explain it |
+
+## What this reveals
+
+Hospitals don't close for Christmas. Follow-up does. The system rarely fails
+at treatment; it fails at continuity — the booked appointment, the
+reconciled medication list, knowing who to call when symptoms change, in
+exactly the two weeks every service is thinnest.
+
+## So what for builders
+
+Continuity is the product: book the follow-up before discharge, check in
+automatically, escalate to a human when it matters. Hospitals and payers
+carry the cost of return visits, so they are the plausible buyers — a
+hypothesis to test, not a proven model. Reminders are not a moat; discharge
+data, clinic integrations and trusted escalation workflow might be.
+
+The cheapest test: one clinic, one holiday period, a discharge checklist
+plus follow-up booking concierge. Measure whether appointments are booked
+before discharge, kept within 7 days, and whether returns fall without
+flooding staff.
+
+## What would change the verdict
+
+Evidence on whether booked-before-discharge follow-up actually mediates the
+outcomes, and which patient groups benefit most. Until then: association,
+not proof — and a checklist worth sending to anyone discharged home this
+week. Follow-up booked? Medications reconciled? Who to call if symptoms
+change?
+
+Know someone working in a hospital this Christmas? Send them this — and
+thank them. Care does not take a holiday because they don't.
+
+## What I am not claiming
+
+That holiday discharge or missed follow-up causes deaths or returns; a
+death-rate difference from the composite outcome; that any product works;
+medical advice beyond the general checklist above.
+
+## Bibliography
+
+1. Lapointe-Shaw, Lauren, Peter C. Austin, Noah M. Ivers, Jin Luo, Donald A. Redelmeier, and Chaim M. Bell. "Death and Readmissions after Hospital Discharge during the December Holiday Period: Cohort Study." *BMJ* 363 (2018): k4481. https://doi.org/10.1136/bmj.k4481
+2. Phillips, David P., Jason R. Jarvinen, Ian S. Abramson, and Rosalie R. Phillips. "Cardiac Mortality Is Higher around Christmas and New Year's than at Any Other Time: The Holidays as a Risk Factor for Death." *Circulation* 110, no. 25 (2004): 3781–3788. https://doi.org/10.1161/01.CIR.0000151424.02045.F7
+3. Knight, Josh, Chris Schilling, Adrian Barnett, Rod Jackson, and Phillip Clarke. "Revisiting the 'Christmas Holiday Effect' in the Southern Hemisphere." *Journal of the American Heart Association* 5, no. 12 (2016): e005098. https://doi.org/10.1161/JAHA.116.005098

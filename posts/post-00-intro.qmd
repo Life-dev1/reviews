@@ -3,12 +3,8 @@ title: "Interesting is not enough. I review what could be built."
 author: "Yusan Wong"
 date: 2026-12-18
 categories: ["Start here"]
-description: "Why I review companies, ideas and research in public — and the five tests every review has to pass."
-underline: "what could be built"
-instagram: "https://www.instagram.com/p/DhF_Ibyjkq_/"
+description: "Why I review companies, ideas and research in public — and the different question each suit has to answer."
 draft: false
-aliases:
-  - ../about.html
 ---
 
 Hi, I'm Yusan Wong.
@@ -24,27 +20,28 @@ break first?
 
 ## The four suits
 
-- **♦ Company Review** — is this a real business, or a good story?
-- **♣ Idea Review** — could this become a company worth building?
-- **♥ Research Review** — what do we actually know, and what is still a claim?
-- **♠ Wild Review** — anything that doesn't fit the other three. Yet.
+Each suit asks a different question. The startup lens stays; the questions
+change.
 
-## The five tests
-
-Every review, whatever the suit, runs the same five tests:
-
-1. **Problem and customer** — whose problem, and how painful is it?
-2. **Wedge** — what's the smallest way in?
-3. **Business model** — who pays, and why would they keep paying?
-4. **Moat** — what makes this defensible when others copy it?
-5. **Execution** — where does it get hard, and what would prove it works?
+- **♦ Company Review** — is this company solving a worthwhile problem
+  through the best, most defensible approach? Problem and customer, wedge,
+  business model, moat, execution.
+- **♣ Idea Review** — is this idea feasible, and worth exploring further as
+  a startup? The pain, feasibility, desirability, viability — and the
+  cheapest test, with the kill criterion that would make me walk away.
+- **♥ Research Review** — what does this evidence actually show, and what
+  problem does it reveal about the status quo? The claim, its validity, the
+  underlying problem, what it means for builders, and what would change
+  the verdict.
+- **♠ Wild Review** — why is this interesting, and what question does it
+  leave us with? Curiosity first, lightest structure, still sourced.
 
 ## The evidence standard
 
 Announced is not reported. Screening is not diagnosis. A run rate is not
-revenue. A forecast is not a fact. When a number matters, I'll tell you
-which of those it is — and in these deep dives, every claim carries its
-source so you can check me.
+revenue. A forecast is not a fact. When a number matters, I'll tell you which
+of those it is — and in these deep dives, every claim carries its source so
+you can check me.
 
 ## Part one, part two, part three
 
@@ -53,7 +50,7 @@ crack at the problem myself with the smallest possible MVP, and a part
 three, where I show what broke. Failure is the most important part of
 learning, so I'm building the failure in on purpose.
 
-[Try. Fail. Learn.]{.rv-note}
+Try. Fail. Learn.
 
 First up was a company selling how experts think. After that — you tell me.
 What should I review next?

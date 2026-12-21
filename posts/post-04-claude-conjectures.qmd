@@ -1,0 +1,85 @@
+---
+title: "Claude Conjectures: 270 candidate discoveries, 4 with lab support"
+author: "Yusan Wong"
+date: 2026-12-23
+categories: ["♥ Research Review"]
+description: "Anthropic's agents proposed 270 candidate discoveries in biology. Only four have preliminary lab support. When hypotheses get cheap, validation becomes the business."
+draft: true
+---
+
+*♥ Research Review*
+
+270 candidate discoveries. 4 with lab support.
+
+Anthropic pointed teams of Claude agents at public genome and protein data
+and published what they found: an open catalog of 270 candidate discoveries
+in biology — from viruses that may read genetic code 8–16 letters at a time,
+to natural gene editors that could become tools for medicine, to a gene
+family that might encode most shark smell receptors.
+
+Candidate is the key word. These are conjectures: well supported by evidence
+and refined by Anthropic's scientists, but not peer reviewed and not
+confirmed by experiment. Some will prove false. Four have preliminary lab
+support, all from Anthropic's own lab. The other 266 are still unconfirmed —
+so there is no hit rate yet.
+
+So Anthropic is offering up to $100 million in grants for academic and
+nonprofit labs to test them: $120,000 in cash plus $100,000 in Claude
+credits per accepted project, with results — including nulls — asked to be
+shared publicly within six months.
+
+## Claims checked
+
+| Claim | Source | Verdict |
+|---|---|---|
+| Open catalog of candidate discoveries in biology, made by Anthropic's molecular biology team plus teams of Claude agents searching public scientific data | [About Claude Conjectures](https://conjectures.claude.com/about); [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) | Confirmed, primary |
+| 270 entries in the catalog at launch | [Claude Conjectures catalog](https://conjectures.claude.com/) (count checked 20 Dec 2026); the announcement itself says only "several hundred" | Confirmed as catalog count; never "270 discoveries" |
+| Conjectures are well supported and refined by scientists, but not peer reviewed or confirmed by experiment; some will prove false, some may already be known | [About](https://conjectures.claude.com/about) | Confirmed, Anthropic's own definition |
+| Preliminary evidence supporting four conjectures, tested in Anthropic's own lab | [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) | Confirmed as preliminary, in-house, selected — not a hit rate |
+| The other 266 have no experimental support yet; some are already being tested | Catalog labels, e.g. shark-receptor conjecture "Being tested by the University of Chicago" | "Unconfirmed" is the honest word, not "untested" |
+| Up to $100M grant program | [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) | A ceiling, not a spent or committed lump sum |
+| $120,000 cash (incl. up to $20,000 indirect costs) + $100,000 Claude credits per accepted project; academic/nonprofit labs only | [About](https://conjectures.claude.com/about); [Grant terms](https://conjectures.claude.com/grant-terms) | Confirmed, primary |
+| Results belong to the grantee institution; Anthropic takes no licence; nulls asked to be shared publicly within six months | [Grant terms §6.2](https://conjectures.claude.com/grant-terms) | True for grantee results — but some catalog pages disclose a patent application already filed, so "zero IP" is not claimed |
+| Some viruses may read 8–16 genetic letters as a single codon, not three | [Conjecture no. 29](https://conjectures.claude.com/genome-gazing/29) | A conjecture; the page itself lists alternative explanations alignments cannot exclude |
+
+## What this reveals
+
+AI just made biology ideas abundant. Testing them is the new bottleneck —
+and the new business. The scarce, valuable layer is whoever can test ideas
+fastest and most credibly: standardised assays, a cheapest-falsification
+test with a turnaround guarantee, and a registry of which conjectures held
+up and which failed. Negative results nobody publishes are data nobody else
+has.
+
+One catch for builders: the grant money is academic/nonprofit-only. A
+for-profit validation company sells to labs and AI-for-science companies; it
+cannot take the grant itself.
+
+## What would change the verdict
+
+The true hit rate once external labs report — and whether nulls really get
+shared. How much of the up-to-$100M ceiling is actually awarded. Whether the
+four in-house results replicate in outside labs. And which conjectures carry
+patent-application disclosures: check each page before building on it.
+
+## What I am not claiming
+
+"270 discoveries" or breakthroughs; any hit rate (4 of 270 is selected,
+in-house and preliminary); "266 untested"; $100M as spent; "zero IP"
+unqualified; an eight-letter genetic code as fact.
+
+## Open questions
+
+Which conjecture would you test first — and what experiment would convince
+you? A possible Part 2: pick one conjecture, design the cheapest experiment
+that could kill it, and show the costing.
+
+## Bibliography
+
+1. Anthropic. "Introducing Claude Conjectures." December 17, 2026. https://www.anthropic.com/conjectures
+2. Anthropic. "About Claude Conjectures." Accessed December 20, 2026. https://conjectures.claude.com/about
+3. Anthropic. "Viral tRNAs with Two Anticodon-like Loops May Read 8–16 Nucleotides as a Single Codon." Claude Conjectures, Genome Gazing, no. 29. Accessed December 20, 2026. https://conjectures.claude.com/genome-gazing/29
+4. Anthropic. "Wolbachia TALE-like Proteins May Cause Targeted, Heritable Mutations in Insect rRNA Genes." Claude Conjectures, Genome Gazing, no. 37. Accessed December 20, 2026. https://conjectures.claude.com/genome-gazing/37
+5. Anthropic. "Most Olfactory Receptors in Sharks May Belong to a Largely Overlooked GPR139-like Family." Claude Conjectures, Genome Gazing, no. 22. Accessed December 20, 2026. https://conjectures.claude.com/genome-gazing/22
+6. Anthropic. "Exploration Grant Program Terms." Effective December 17, 2026. https://conjectures.claude.com/grant-terms
+7. Anthropic. *Claude Conjectures: An Open Catalog of Candidate Discoveries in Biology.* Catalog count, 270 entries, checked December 20, 2026. https://conjectures.claude.com/
