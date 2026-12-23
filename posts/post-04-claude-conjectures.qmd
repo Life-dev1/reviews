@@ -4,7 +4,7 @@ author: "Yusan Wong"
 date: 2026-12-23
 categories: ["♥ Research Review"]
 description: "Anthropic's agents proposed 270 candidate discoveries in biology. Only four have preliminary lab support. When hypotheses get cheap, validation becomes the business."
-draft: true
+instagram: "https://www.instagram.com/p/DhQd2CoDsBF/"
 ---
 
 *♥ Research Review*
@@ -42,6 +42,15 @@ shared publicly within six months.
 | Results belong to the grantee institution; Anthropic takes no licence; nulls asked to be shared publicly within six months | [Grant terms §6.2](https://conjectures.claude.com/grant-terms) | True for grantee results — but some catalog pages disclose a patent application already filed, so "zero IP" is not claimed |
 | Some viruses may read 8–16 genetic letters as a single codon, not three | [Conjecture no. 29](https://conjectures.claude.com/genome-gazing/29) | A conjecture; the page itself lists alternative explanations alignments cannot exclude |
 
+## Validity: real catalog, unproven claims
+
+The catalog is real and primary-sourced; the discoveries are not yet. Four
+preliminary in-house results out of 270 selected candidates is not a hit
+rate — Anthropic chose which to test first, in its own lab, and published
+the positives. The honest denominator arrives only when external labs
+report, including nulls. Until then, every number in this story should be
+read with its qualifier attached: candidate, preliminary, up to.
+
 ## What this reveals
 
 AI just made biology ideas abundant. Testing them is the new bottleneck —
@@ -54,6 +63,34 @@ has.
 One catch for builders: the grant money is academic/nonprofit-only. A
 for-profit validation company sells to labs and AI-for-science companies; it
 cannot take the grant itself.
+
+### So what for builders, in detail
+
+Sell validation, not hypotheses. Hypotheses just became abundant and free;
+credible falsification is scarce.
+
+- **Customer:** academic labs holding grants, and AI-for-science companies
+  whose candidate lists outgrow their wet labs.
+- **Wedge:** one conjecture family, one standardised assay, a fixed-price
+  cheapest-falsification test with a turnaround guarantee.
+- **Business model:** per-test fees, then a registry subscription — which
+  conjectures held up, which failed, and the negative data nobody else
+  publishes. The registry is the compounding asset.
+- **Unit economics to prove:** cost per decisive test versus grant budgets
+  ($120,000 cash per project sets the ceiling labs can pay) and versus the
+  cost of a lab building the assay itself.
+- **Moat, if any:** turnaround, credibility, and the failure registry.
+  Assays alone are copyable; trusted negative results are not.
+- **Risks:** grant terms exclude for-profits from the money itself; patent
+  disclosures on some catalog pages complicate building on results; and if
+  the hit rate is near zero, demand for testing may collapse with it.
+
+### The cheapest test
+
+Pick one conjecture with a decisive, inexpensive assay. Price the
+falsification, run it, publish the result either way. If labs will pay for
+certainty about one conjecture, the validation layer is a business; if not,
+it is a grant program, not a market.
 
 ## What would change the verdict
 
