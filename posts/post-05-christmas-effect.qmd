@@ -1,24 +1,26 @@
 ---
-title: "The Christmas effect: home for Christmas, follow-up in January?"
+title: "The Grinch who stole follow-up care (healthcare edition)"
 author: "Yusan Wong"
 date: 2026-12-25
 categories: ["♥ Research Review"]
 description: "Discharged home over the December holidays, patients are less likely to see a doctor within a week — and more likely to be back. The gap is continuity, and continuity could be the product."
-draft: true
+instagram: "https://www.instagram.com/p/DhRZVoODoci/"
 ---
 
 *♥ Research Review*
 
-Home for Christmas. Follow-up in January?
+The Grinch who stole follow-up care.
 
-Know someone discharged home for the holidays? The follow-up appointment is
-the gift.
+Healthcare edition: patients go home for Christmas. Their follow-up goes
+missing until January. This one is for the holiday team — discharge is not
+the end of care, it is a handoff.
 
 In Ontario (2002–2016), people discharged home after an urgent admission
 during the two-week December holiday period were less likely to see a
 physician within 7 days than in control periods in late November and
-January: 36.3% vs 47.8%. Death or readmission — an emergency visit or
-urgent rehospitalisation — within 30 days was 25.9% vs 24.7%.
+January: 36.3% (holiday) vs 47.8% (control). Death or readmission — an
+emergency visit or urgent rehospitalisation — within 30 days was 25.9%
+(holiday) vs 24.7% (control).
 
 That is association, not proof: the study did not test whether missed
 follow-up caused the returns. But the pattern is hard to ignore, and it is
@@ -30,8 +32,8 @@ New Zealand, in summer.
 | Claim | Source | Verdict |
 |---|---|---|
 | Ontario: 217,305 patients discharged home after urgent admission in the two-week December holiday period vs 453,641 in late-November/January controls, 2002–2016 | [Lapointe-Shaw et al., BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Verified; "holiday period" is the Ontario school-calendar break, not a fixed 25 Dec–7 Jan |
-| Physician follow-up within 7 days: 36.3% vs 47.8%; within 14 days: 59.5% vs 68.7% | [BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Verified |
-| 30-day death or readmission (ED visit or urgent rehospitalisation): 25.9% vs 24.7% | [BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Verified as a composite — mostly ED returns, not a death rate |
+| Physician follow-up within 7 days: 36.3% (holiday) vs 47.8% (control); within 14 days: 59.5% (holiday) vs 68.7% (control) | [BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Verified |
+| 30-day death or readmission (ED visit or urgent rehospitalisation): 25.9% (holiday) vs 24.7% (control) | [BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Verified as a composite — mostly ED returns, not a death rate |
 | Per 100,000 holiday discharges: 2,999 fewer follow-ups within 14 days; 26 excess deaths and 188 excess admissions attributed by the model | [BMJ 2018](https://pubmed.ncbi.nlm.nih.gov/30530782/) | Model-attributed estimate from observational data |
 | The authors did not test whether reduced follow-up causes the returns | [BMJ 2018, discussion and limitations](https://pmc.ncbi.nlm.nih.gov/articles/PMC6287120/) | Association, not causation |
 | US: cardiac deaths spike at Christmas and New Year, especially out of hospital — 4.65% more than expected in the dead-on-arrival / ED / outpatient subgroup | [Phillips et al., Circulation 2004](https://pubmed.ncbi.nlm.nih.gov/15596560/) | Verified for that subgroup only, not all cardiac deaths |
@@ -59,14 +61,16 @@ flooding staff.
 
 ## What would change the verdict
 
-Evidence on whether booked-before-discharge follow-up actually mediates the
-outcomes, and which patient groups benefit most. Until then: association,
-not proof — and a checklist worth sending to anyone discharged home this
-week. Follow-up booked? Medications reconciled? Who to call if symptoms
-change?
+A trial of booked-before-discharge follow-up (do returns actually fall?);
+cause-specific data on which returns were preventable; adjustment for who
+gets discharged at Christmas; and each ward's own holiday numbers. Until
+then: association, not proof.
 
-Know someone working in a hospital this Christmas? Send them this — and
-thank them. Care does not take a holiday because they don't.
+For the holiday team — don't let the Grinch steal the handoff: follow-up
+booked before discharge, with a date in hand? Medications reconciled, with
+an owner? Escalation named, day and night? Holiday cover staffed? Send
+this to your team — and thank you. Care does not take a holiday because
+you don't.
 
 ## What I am not claiming
 
@@ -79,3 +83,83 @@ medical advice beyond the general checklist above.
 1. Lapointe-Shaw, Lauren, Peter C. Austin, Noah M. Ivers, Jin Luo, Donald A. Redelmeier, and Chaim M. Bell. "Death and Readmissions after Hospital Discharge during the December Holiday Period: Cohort Study." *BMJ* 363 (2018): k4481. https://doi.org/10.1136/bmj.k4481
 2. Phillips, David P., Jason R. Jarvinen, Ian S. Abramson, and Rosalie R. Phillips. "Cardiac Mortality Is Higher around Christmas and New Year's than at Any Other Time: The Holidays as a Risk Factor for Death." *Circulation* 110, no. 25 (2004): 3781–3788. https://doi.org/10.1161/01.CIR.0000151424.02045.F7
 3. Knight, Josh, Chris Schilling, Adrian Barnett, Rod Jackson, and Phillip Clarke. "Revisiting the 'Christmas Holiday Effect' in the Southern Hemisphere." *Journal of the American Heart Association* 5, no. 12 (2016): e005098. https://doi.org/10.1161/JAHA.116.005098
+
+### Business model, in detail
+
+Sell the handoff, not the reminder. A reminder app competes with free
+features in every EHR and phone. A handoff service sells an outcome the
+buyer already budgets for: fewer avoidable returns.
+
+- **Customer:** hospital discharge teams and payers who carry readmission
+  cost. The ward feels the pain; finance feels the cost. Sell to whoever
+  owns both.
+- **Wedge:** one holiday discharge cohort. December is a natural pilot:
+  the gap is widest, the baseline is measurable, and success is visible
+  within 30 days.
+- **Pricing hypothesis:** per-discharge fee for the holiday window, or a
+  share of avoided-readmission savings. Both need the pilot's numbers
+  before they are more than hypotheses.
+- **Unit economics to prove:** cost per covered discharge (concierge time,
+  messaging, escalation cover) versus the cost of one return visit. The
+  model only works if covering many patients costs less than the few
+  returns it prevents.
+- **Moat, if any:** discharge data, clinic integrations, and escalation
+  trust — being the service staff actually hand patients to. Software
+  alone is not defensible here.
+- **Risks:** alert fatigue, holiday staffing as the real bottleneck,
+  reimbursement and liability deciding who is allowed to sell this at all.
+
+### Pilot design
+
+One clinic or ward, one December. Every eligible discharge gets: follow-up
+booked before discharge with date in hand, medication list reconciled with
+a named owner, a named escalation contact day and night, and automated
+check-ins with human escalation. Compare against the same ward's previous
+December and against control periods: booking rate, 7-day follow-up kept,
+30-day returns, staff time per patient. Pre-register the kill criterion:
+if follow-up rises but returns do not fall, the continuity hypothesis —
+at least in this form — is wrong, and that is worth knowing.
+
+## What would change the verdict
+
+- A trial (randomised or stepped-wedge) of booked-before-discharge
+  follow-up showing returns actually fall — or do not.
+- Cause-specific data: which holiday returns were preventable with earlier
+  follow-up, and which were not.
+- Fairer adjustment for who gets discharged at Christmas: sicker patients,
+  or simply patients discharged sooner to free beds?
+- Local numbers. Ontario is not your ward; a hospital's own holiday data
+  beats any imported statistic.
+
+## For the holiday team
+
+Don't let the Grinch steal the handoff:
+
+- Follow-up booked before discharge — date in hand, not "see your doctor
+  soon"?
+- Meds reconciled — what changed, what stopped, who owns the list?
+- Escalation named — who does the patient call, day or night?
+- Holiday cover staffed — who receives the handoff when clinics close?
+
+Working the holiday shift? Thank you. Care does not take a holiday because
+you don't.
+
+## Bibliography
+
+1. Lapointe-Shaw, Lauren, Peter C. Austin, Noah M. Ivers, Jin Luo, Donald
+   A. Redelmeier, and Chaim M. Bell. "Death and Readmissions after Hospital
+   Discharge during the December Holiday Period: Cohort Study." *BMJ* 363
+   (2018): k4481. https://doi.org/10.1136/bmj.k4481
+2. Phillips, David P., Jason R. Jarvinen, Ian S. Abramson, and Rosalie R.
+   Phillips. "Cardiac Mortality Is Higher around Christmas and New Year's
+   than at Any Other Time: The Holidays as a Risk Factor for Death."
+   *Circulation* 110, no. 25 (2004): 3781–3788.
+   https://doi.org/10.1161/01.CIR.0000151424.02045.F7
+3. Knight, Josh, Chris Schilling, Adrian Barnett, Rod Jackson, and Phillip
+   Clarke. "Revisiting the 'Christmas Holiday Effect' in the Southern
+   Hemisphere." *Journal of the American Heart Association* 5, no. 12
+   (2016): e005098. https://doi.org/10.1161/JAHA.116.005098
+
+*"Holiday period" differs by study: Ontario's two-week school-calendar
+break (1) vs 25 Dec–7 Jan (2, 3). All three are observational —
+association, not proof of cause.*
