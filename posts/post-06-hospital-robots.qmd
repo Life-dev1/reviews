@@ -1,0 +1,224 @@
+---
+title: "Robots are already in hospitals. What should they touch next?"
+author: "Yusan Wong"
+date: 2026-12-28
+categories: ["♣ Idea Review"]
+description: "Carrying supplies is the solved part. The interesting startup question is the next risk level up: can a robot earn the right to clean an empty room?"
+instagram: "https://www.instagram.com/p/DheKXTYjgii/"
+---
+
+*♣ Idea Review*
+
+Picture a nurse at 2 a.m.
+
+She is not at a bedside. She is walking a sealed tote down a corridor, for
+the fortieth time that shift, because the supplies have to get from
+pharmacy to ward and there is nobody whose actual job that is.
+
+Now picture a small robot doing that walk instead, smiling face on its
+screen, while she goes back to the patient.
+
+That robot already exists. So here is the question I cannot leave alone:
+if carrying is solved, what should it touch next?
+
+## First: are robots actually in hospitals yet?
+
+Yes. For carrying, at least.
+
+Diligent Robotics' Moxi reports more than 1.3 million deliveries across 25
+US hospitals, returning more than 600,000 staff hours. At one Texas
+hospital, staff routine movements topped 300 a day before a delivery robot
+took on roughly 70,000 deliveries.
+
+Investors have noticed. Andreessen Horowitz is predicting robots for the
+hospital floor in 2027.
+
+But notice what all of that proves, and what it does not.
+
+It proves a robot can navigate a real hospital, carry a sealed load, and
+not get in everyone's way. It does not prove the robot should clean a
+room, prepare a sterile pack, or help scan a patient.
+
+Those are different jobs. With different ways to fail.
+
+And that distinction is where the startup idea lives.
+
+## Hospitals run on walking
+
+Here is the thing nobody puts in a pitch deck: hospitals run on walking.
+
+Supplies. Linen. Lab samples. Medication. Sterile kits. Everything moves,
+constantly, between pharmacy, wards and sterile supply — and much of that
+movement is done by people trained for care, not logistics.
+
+Nobody's job title is "walker of supplies." Yet the walking is
+load-bearing. When it does not happen, care waits.
+
+So the pain is real, and it has a named sufferer on every shift. It is
+also deeply unglamorous.
+
+I have come to think that is a feature. Unglamorous pains have operations
+budgets attached to them. Innovation theatre does not.
+
+But wait. If carrying is already deployed, is there anything left to
+build?
+
+Yes — if you stop thinking of "hospital robot" as one job.
+
+## Four segments. Four risk levels.
+
+Split hospital work by what can go wrong, and a ladder appears:
+
+1. **Carry** — supplies, linen, lab samples. Failure mode: a late tote.
+   Annoying, with a workaround. Already deployed.
+2. **Clean** — empty-room disinfection, waste. Failure mode:
+   contamination. The next patient inherits your mistake.
+3. **Prepare** — restock, sterile packs, room setup. Failure mode: a
+   broken chain of custody. The right thing, in the wrong place, or the
+   wrong thing entirely.
+4. **Assist** — patient-adjacent help, like ultrasound support. Failure
+   mode: patient harm, under supervision and regulation.
+
+Read that ladder again. Each step up is not just "more robot." It is a new
+safety case, a new buyer conversation, a new burden of proof.
+
+Sell all four as one product and you inherit the hardest problem on day
+one. Earn them one at a time and each level buys you the trust — and the
+data — for the next.
+
+That ladder is the startup. Not another delivery robot.
+
+## My rule: outsource the route, keep the judgment
+
+So where do you draw the line?
+
+Mine is simple. Robots get the repeatable routes, the sealed loads, the
+empty rooms, the checklists.
+
+Humans keep the exceptions, the sterile fields, the patient contact, and
+the final sign-off.
+
+Every robot task ends with a human who can say no.
+
+That sounds conservative. It is actually the wedge. Because the real
+product here is not navigation. It is delegation.
+
+Will a busy nurse hand this specific trip to the robot, on a bad shift,
+without checking twice? If she double-checks, escorts it, or quietly keeps
+walking the trips herself, the hours-back story collapses — no matter how
+good the robot is.
+
+Trust is the metric. Everything else is engineering.
+
+## Who pays for the next level?
+
+Hospitals pay for hours back — if the hours are real.
+
+The buyer is operations and nursing leadership, not the patient. The model
+is robot-as-a-service: robots on site, service included, no capital
+purchase for the hospital to maintain. Rates are not publicly listed, so
+any price in a pitch today is a hypothesis to test with buyers, not a fact
+to quote.
+
+And the maths has to be honest. Per route, a founder should be able to
+say: trips per day, minutes per trip before, human minutes per trip after,
+failure and rescue rate, and who owns each exception.
+
+Then there are the quiet questions. Who is liable when a delivery is late
+or wrong? What does downtime look like at 2 a.m.? How is the robot itself
+cleaned, and who signs that off?
+
+None of those are answered by a delivery count. All of them will be asked
+before a contract.
+
+Why now, though? Two things are true at once. A deployed base exists, so
+"does carrying work at all?" is answered. And investor attention is
+pointing at 2027, which means hospitals will take meetings.
+
+It also means ten founders may get funded to discover the same procurement
+wall. Attention is not demand.
+
+## The test I would actually run
+
+Here is where I part ways with the obvious playbook.
+
+Do not test another delivery route. Carrying is done; replicating it
+teaches you nothing new and builds you nothing defensible.
+
+Test level 2 instead: the empty-room clean.
+
+One discharged room. No patient. The robot disinfects and restocks. A
+human inspects and signs off before the next patient comes in.
+
+That is it. That is the whole experiment.
+
+The safety gates are non-negotiable: empty room only, door closed during
+disinfection, infection-control approval of the protocol, and human
+sign-off at the end.
+
+And here is the part I like most: you can audit it. Fluorescent markers on
+the surfaces a clean should touch, checked afterwards under UV light. The
+missed spots glow. There is nowhere for a bad clean to hide — including
+the human baseline you are comparing against.
+
+Measure three things. Missed spots versus the human clean. Room turnover
+time. And whether staff trust the sign-off enough to use it every shift,
+not just when someone is watching.
+
+Then decide the kill criterion before you build anything:
+
+Kill it if missed spots beat the human baseline. Kill it if turnover is
+not faster. Kill it if staff will not trust the sign-off.
+
+No trust, no level 3.
+
+Pass, and you have earned something real: the prepare level — restock and
+sterile packs, with chain-of-custody checks. Pass that, and only then,
+with a clinical partner and a regulatory plan, do you go anywhere near a
+patient.
+
+## What would change my mind
+
+A few things, honestly.
+
+If the returned hours turn out to be robot hours, not staff hours actually
+given back. If supervision, loading and rescuing quietly eat the saving.
+If infection control says the empty room is still too risky to delegate.
+
+Any of those, and the ladder stops at level 1 — a good business, maybe,
+but not the one I am describing.
+
+I do not know yet whether level 2 works. Nobody gets to know without
+running the test. That is rather the point of this account: review the
+idea, then go and try the smallest version of it.
+
+Carry is done.
+
+Earn the next level.
+
+## Claims checked
+
+| Claim | Source |
+|---|---|
+| Investors predict robots for the hospital floor in 2027 | Andreessen Horowitz, "Big Ideas 2027," December 2026 — a prediction, cited as one |
+| Moxi: more than 1.3 million deliveries, 25 US hospitals, more than 600,000 staff hours returned | [AWS, "Diligent Robotics Case Study"](https://aws.amazon.com/solutions/case-studies/diligent-robotics-case-study) |
+| Moxi passed 1 million picks/deliveries in healthcare settings | [The Robot Report](https://www.therobotreport.com/diligent-robotics-hits-1m-picks-with-moxi-robot-in-healthcare-settings/) |
+| UTMB Health Angleton Danbury: ~70,000 deliveries, ~22,000 delivery hours, staff routine movements topping 300 a day | [Diligent Robotics, UTMB case study (PDF)](https://www.diligentrobots.com/s/Diligent_UTMB_Case_Study.pdf) |
+| Robot-as-a-service model; rates not publicly listed | [AWS case study](https://aws.amazon.com/solutions/case-studies/diligent-robotics-case-study) |
+| The risk ladder and the level-2 test | My analysis — the experiment I would run, not a sourced result |
+
+The delivery and hours figures above are Diligent's own reporting, which is
+why I have kept the word "reports" attached to them. What they establish is
+deployment. Whether the next level is safe is exactly what the test is for.
+
+## Bibliography
+
+1. Amazon Web Services. "Diligent Robotics Case Study." Accessed December
+   2026. https://aws.amazon.com/solutions/case-studies/diligent-robotics-case-study
+2. Diligent Robotics. "UTMB Health Angleton Danbury Campus Case Study."
+   Accessed December 2026.
+   https://www.diligentrobots.com/s/Diligent_UTMB_Case_Study.pdf
+3. Andreessen Horowitz. "Big Ideas 2027." December 2026.
+4. The Robot Report. "Diligent Robotics Hits 1M Picks with Moxi Robot in
+   Healthcare Settings." Accessed December 2026.
+   https://www.therobotreport.com/diligent-robotics-hits-1m-picks-with-moxi-robot-in-healthcare-settings/
