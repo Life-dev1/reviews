@@ -1,0 +1,204 @@
+---
+title: "Eleven trials could shape medicine in 2027"
+author: "Yusan Wong"
+date: 2026-12-30
+categories: ["♥ Research Review"]
+description: "Nature Medicine's eleven expert picks for 2027: what they are, who they could help, and — in the deep dive — each trial read as a product in a company."
+instagram: "https://www.instagram.com/p/DhjYFkHjuWW/"
+---
+
+*♥ Research Review*
+
+Picture a treatment you only have to take once.
+
+No weekly injection to remember. No daily pill to quietly stop. One
+infusion, and the edit stays. Or picture the opposite end of medicine: a
+house that protects a child from malaria while she sleeps, because the
+protection was built into the walls.
+
+That is the direction eleven trials are pointing in 2027. And the
+interesting part is not any single drug. It is the pattern they make
+together.
+
+*Nature Medicine* asked leading researchers which clinical trials they
+will watch most closely in 2027.[^1] Wording matters here: these are
+expert picks, not results. Nothing below proves a therapy works, is safe,
+or will be approved. 2027 is when we find out.
+
+## The eleven, at a glance
+
+| # | Trial / therapy | What it tests | Stage / timing in the article |
+|---|---|---|---|
+| 1 | PARTNERS: MBP134 + remdesivir | Whether either drug reduces deaths within 28 days in Bundibugyo virus disease; factorial design, everyone gets supportive care | Outbreak platform trial, DR Congo; first patient enrolled ~6 weeks after the outbreak began |
+| 2 | BREAST-POCET (Sweden) + SPRING (Ethiopia) | AI-supported point-of-care breast ultrasound by non-specialist health workers | SPRING recruitment complete, 5,300 women screened; both studies expected ready for publication in 2027 |
+| 3 | MARITIME-1/2: MariTide | Once-monthly GLP-1 agonism + GIP antagonism for obesity, with and without type 2 diabetes | Phase 3; primary endpoints scheduled January 2027, 72-week weight loss and safety |
+| 4 | ANCHOR: MK-1406 | Long-acting antiviral flu prophylaxis in people at greater risk of complications | Phase 3; primary completion expected June 2027. Phase 2b NAVIGATE cut symptomatic lab-confirmed flu 76% at the highest dose over 24 weeks |
+| 5 | Uganda Housing Modification Study | Full-house screening / insecticide-treated eave tubes vs control for clinical malaria in under-5s | Cluster-randomised, 60 clusters, ~6,000 households, ~1,500 households followed 1 year; results expected 2027 |
+| 6 | ENV-308 | Oral Lac-Phe mimic ("exercise in a pill") for weight-loss maintenance after stopping GLP-1 medicines | Planned phase 2; early phase 1 reports suggest tolerability, public data limited |
+| 7 | INTerpath-005: V940 + pembrolizumab | Individualised mRNA therapy built from tumour mutations in muscle-invasive bladder cancer | Randomised phase 2 after surgery (plus a phase 1 combination study) |
+| 8 | Pulse-1: VERVE-201 | Single-infusion base editing to switch off *ANGPTL3* and lower LDL cholesterol and triglycerides | Phase 1b safety / early biology; primate ANGPTL3 down >90% for 3 years (animal data); up to 15-year follow-up |
+| 9 | KLK2-PASenger / KLK2-comPAS: pasritamig | T-cell engager against KLK2 in hormone-resistant metastatic prostate cancer | Two phase 3 trials; overall survival the outcome that matters most |
+| 10 | ASTRA: AURN001 | Single administration of donor corneal endothelial cells instead of a transplant | Phase 3, 130 participants, 12 US sites; vision at 6 months. Same therapy approved in Japan in 2023 as Vyznova; 1 donor = up to 1,000 treatments |
+| 11 | TRAILBLAZER-ALZ 3: donanemab | Treating pre-symptomatic, blood-test-identified Alzheimer's to delay clinical onset | Measures time to clinical symptoms; donanemab already slows decline in early *symptomatic* disease — a different question |
+
+
+## What they mean together
+
+But read the eleven side by side and a shape appears. Medicine is trying
+to move **earlier** — before Alzheimer's symptoms, closer to home with AI
+breast ultrasound. **Once** — one base-editing infusion, one corneal cell
+injection, monthly instead of weekly. And **built into the system** —
+screened houses, outbreak trial platforms ready before the outbreak — so
+protection does not depend on perfect behaviour.
+
+For a founder, that pattern is a map. Every time therapy moves earlier or
+becomes one-time, the hard part moves with it: finding the right people,
+manufacturing the dose, delivering it, and following patients for up to
+15 years. The molecule is half the intervention. The pathway is the
+other half — and pathways are buildable.
+
+[^1]: May, M., et al. "Eleven Clinical Trials That Will Shape Medicine in
+    2027." *Nature Medicine*, December 2, 2026.
+    <https://www.nature.com/articles/s41591-026-04791-y>. Every trial
+    detail and figure in this deep dive comes from this article unless
+    labelled as my analysis.
+
+## Claims checked
+
+| Claim | Source | Verdict |
+|---|---|---|
+| The eleven are trials researchers will be "watching most closely in 2027" | [May et al., *Nature Medicine* 2026](https://www.nature.com/articles/s41591-026-04791-y) | Expert picks, not results; keep "could / to watch" |
+| ~49% of ~150,000 Danish semaglutide starters discontinued within 12 months | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) (MariTide section) | Verified as stated; the adherence case for monthly dosing |
+| MariTide MARITIME-1/2 phase 3 primary endpoints scheduled January 2027 (72 weeks) | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | Verified; first big readout of the list |
+| MK-1406 reduced symptomatic lab-confirmed flu by 76% at the highest dose over 24 weeks | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | Verified for phase 2b NAVIGATE vs placebo — not yet phase 3 ANCHOR |
+| Uganda housing trial: 60 clusters, ~6,000 households randomised | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | Verified; ~1,500 households with under-5s followed for malaria incidence |
+| ENV-308 phase 2 is planned; public data limited | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | Weakest-evidence pick on the list; do not present as equally proven |
+| VERVE-201: ANGPTL3 down >90%, suppressed 3 years | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | **Nonhuman primates, not people**; human trial is phase 1b safety/early biology, follow-up up to 15 years |
+| 1 corneal donor = up to 1,000 AURN001 treatments; Vyznova approved in Japan 2023; ASTRA 130 enrolled at 12 US sites | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | Verified as stated; no rejection reported so far is not proof of none |
+| SPRING screened 5,300 women in Ethiopia; WHO projects 11.1M health-worker shortage by 2030 | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | Verified as stated; authors flag linking detection to diagnosis/treatment as the hard part |
+| Donanemab slows decline in early symptomatic Alzheimer's; TRAILBLAZER-ALZ 3 tests delaying onset pre-symptomatically | [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | Keep the two claims separate; prevention is unproven |
+| Some contributors champion their own trials (Verve developer, ASTRA investigator, Lilly-collaborating Alzheimer's author, Lac-Phe discoverer) | Author affiliations in [May et al.](https://www.nature.com/articles/s41591-026-04791-y) | Advocacy-informed list, not an independent ranking |
+
+## First, the honest part: what this list is not
+
+Three cautions before anyone trades on this list. First, **mixed stages**:
+phase 3 readouts due in January 2027 sit beside a phase 1b safety study and
+a merely planned phase 2. "To watch in 2027" spans "answer arriving" to
+"question finally being asked properly." Second, **advocacy**: several
+authors are directly involved in what they champion. That does not
+invalidate the picks — insiders know where the interesting data will land —
+but it is not an independent ranking, and the framing ("could shape
+medicine") is the journal's headline, not a finding. Third, **surrogates
+and animals**: the most quotable number on the list, >90% ANGPTL3
+suppression for three years, is primate data. Human durability and safety
+for an irreversible edit is a 15-year question, and 2027 will answer only
+its first chapter.
+
+## Who could feel this first?
+
+This is the part worth being excited about, community by community.
+**Patients and families:** a monthly injection instead of a weekly one
+to quietly quit; vision restored by one cell injection instead of waiting
+for a donor cornea; Alzheimer's treated before symptoms, while there is
+still a life to protect. **Clinicians:** AI-supported ultrasound that lets
+non-specialist health workers find breast cancer closer to home, and
+long-acting flu prevention for the patients they worry about most.
+**Communities with least access:** a house screened against malaria while
+a child sleeps; 5,300 women screened in Ethiopia; an Ebola trial platform
+ready to enrol weeks into an outbreak instead of starting from zero.
+None of this is proven yet — that is what 2027 is for — but the direction
+is care that asks less of people and reaches them sooner.
+
+## Each trial as a product in a company
+
+Here the startup lens belongs: read each piece of research as if it were
+the idea/product inside a company. What is being sold, who pays, and what
+would make it defensible? (My analysis, not the article's claims.)
+
+| # | Trial as product | Who pays / customer | What would make it defensible |
+|---|---|---|---|
+| 1 | PARTNERS — outbreak-ready trial platform | Governments, WHO, funders | Pre-approved protocols and sites that enrol in weeks, not months |
+| 2 | AI breast ultrasound for non-specialists | Health systems, screening programmes | Completed referrals, not accuracy alone; training + QA network |
+| 3 | MariTide — monthly obesity injection | Payers, patients | Adherence: staying on it beats weekly rivals people quit |
+| 4 | MK-1406 — long-acting flu prevention | Payers, employers, care homes | One dose covering a season for high-risk groups |
+| 5 | Screened housing vs malaria | Governments, donors, housing finance | Annualised cost vs bednets; who finances the upfront build |
+| 6 | ENV-308 — weight-loss maintenance pill | Patients, payers | Keeping weight off after GLP-1s stop; weakest evidence so far |
+| 7 | Personalised mRNA bladder therapy | Payers, oncology centres | Tumour-sequencing-to-dose turnaround and manufacturing |
+| 8 | VERVE-201 — one-time cholesterol edit | Payers (one-time, high price) | Durability in people + 15-year follow-up registry |
+| 9 | Pasritamig — prostate T-cell engager | Payers, oncology centres | Overall-survival benefit in hormone-resistant disease |
+| 10 | AURN001 — corneal cells, 1 donor to 1,000 | Eye centres, payers | Cell manufacturing/logistics at scale, no transplant wait |
+| 11 | Donanemab before symptoms | Payers, memory clinics | Finding the right people early: blood test, confirm, treat, monitor |
+
+The pattern across the table is the same: the molecule is half the
+product. The other half is the pathway — finding people, making doses,
+delivering, following up. That pathway is where a company can be built.
+
+## The bottleneck is moving around the drug
+
+The bottleneck is moving around the drug. Adherence: if roughly half of
+people starting a weekly obesity injection stop within a year, dosing
+frequency is not a convenience feature, it is the product. Detection:
+treating Alzheimer's before symptoms, or finding breast cancer with a
+handheld probe, is useless if nobody is found, confirmed, referred and
+treated in time — the breast-ultrasound authors say this themselves.
+Scarcity: one donor per corneal transplant is a supply chain that cell
+therapy rewrites to one donor per up-to-1,000 treatments. And financing:
+malaria-proof housing annualises to a cost comparable to bednets, but the
+upfront investment is beyond most families, so the payer cannot be the
+patient. In each case the molecule is only half the intervention; the
+pathway is the other half.
+
+## So what would I build?
+
+Sell the pathway, not just the molecule. The plausible customers are
+sponsors and health systems who can prove a therapy works but cannot find,
+prepare, deliver to, or follow up the right patients — for up to 15 years
+in gene editing. The wedge is one pathway end to end (blood test, confirm,
+treat, monitor for pre-symptomatic Alzheimer's; or donor-cell manufacturing
+and logistics for corneal therapy), sold per completed pathway rather than
+per test. The business model is per-pathway or per-patient fees to sponsors
+and payers, manufacturing/logistics margin in cell therapy, and
+public/multisector financing for housing-style prevention where the payer is
+not the patient. The moat is not the assay or the app: it is proprietary
+pathway outcome data (who was found, who converted, who stayed), a trusted
+clinical network, and regulatory-grade long-term follow-up registries.
+
+The cheapest honest pilot: one pathway, one sponsor or clinic network,
+measured on completed pathways and time-to-treatment against standard
+referral — not test accuracy alone. Kill criterion: if completed-pathway
+rate and time-to-treatment do not beat the referral baseline, the pathway
+layer is a concierge, not a company. This is a hypothesis to test, not a
+proven model.
+
+## What would change the verdict
+
+January 2027 first: do MARITIME-1/2 show monthly dosing keeps weight loss
+and safety competitive at 72 weeks — and, harder, do people actually stay
+on it? June 2027: does MK-1406's phase 2b flu protection hold in the
+higher-risk ANCHOR population? Through 2027: ASTRA vision at six months;
+Uganda housing malaria incidence and its economics; breast-ultrasound
+accuracy *and* completed referrals. Longer term: VERVE-201 human safety
+and durability, and whether treating pre-symptomatic Alzheimer's delays
+onset in a way families can feel, at a cost systems can pay. A single
+readout that changes care for people who feel healthy today — safely,
+affordably, at scale — would upgrade this list from "to watch" to
+"turning point." Negative or equivocal readouts would be equally
+informative: earlier and once only win if the pathway and the payer come
+with them.
+
+## Part 2: the readout tracker
+
+This review gets a Part 2. I will keep a public 2027 readout tracker —
+trial, phase, expected readout, what would change the verdict — and revisit
+it as results land, starting with MariTide in January. If the pattern
+(earlier, once, built in) survives contact with the data, the tracker is
+where it will show; if it breaks, that is the more interesting post.
+
+## Bibliography
+
+May, M., et al. "Eleven Clinical Trials That Will Shape Medicine in 2027."
+*Nature Medicine*, December 2, 2026.
+https://www.nature.com/articles/s41591-026-04791-y
+
+*♥ Research Review — what do we actually know, and what is still a claim?
+Which 2027 readout are you watching?*
